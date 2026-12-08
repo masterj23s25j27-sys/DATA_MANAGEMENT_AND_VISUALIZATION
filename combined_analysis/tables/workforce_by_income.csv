@@ -1,0 +1,5 @@
+﻿Income_Group,Physicians_Per_1000_Pop,Avg_GP_Wait_Days,Medicine_Shortage_Vulnerability_Index,Out_Of_Pocket_Health_Spend_Pct,countries
+High Income,3.6,6.65,40.5,16.85,34
+Low Income,1.2,16.0,94.0,64.0,1
+Lower-Middle Income,1.0,11.4,80.0,45.400000000000006,14
+Upper-Middle Income,2.2,10.0,68.0,31.0,21

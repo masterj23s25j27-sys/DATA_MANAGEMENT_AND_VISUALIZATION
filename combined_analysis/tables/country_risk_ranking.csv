@@ -1,0 +1,71 @@
+﻿Region,ISO_Code,Income_Group,Physicians_Per_1000_Pop,Avg_GP_Wait_Days,Medicine_Shortage_Vulnerability_Index,Out_Of_Pocket_Health_Spend_Pct,Composite_Supply_Clinician_Risk_Score
+Nigeria,NGA,Lower-Middle Income,0.4,16.5,89,71.2,86.5
+Syria,SYR,Low Income,1.2,16.0,94,64.0,81.7
+Bangladesh,BGD,Lower-Middle Income,0.7,13.5,82,73.0,81.6
+Kenya,KEN,Lower-Middle Income,0.2,15.5,86,24.1,77.1
+Venezuela,VEN,Upper-Middle Income,1.7,17.5,92,61.5,76.8
+Egypt,EGY,Lower-Middle Income,0.8,9.0,79,59.2,76.8
+Pakistan,PAK,Lower-Middle Income,1.1,11.0,85,54.2,76.4
+Iraq,IRQ,Upper-Middle Income,1.0,11.5,84,48.5,75.5
+Guatemala,GTM,Upper-Middle Income,1.2,14.0,78,54.8,72.7
+Morocco,MAR,Lower-Middle Income,0.7,12.5,74,46.2,72.6
+Philippines,PHL,Lower-Middle Income,0.8,11.8,71,44.6,70.3
+Iran,IRN,Lower-Middle Income,1.6,8.8,83,39.5,69.0
+Paraguay,PRY,Upper-Middle Income,1.4,11.8,75,39.4,66.8
+Vietnam,VNM,Lower-Middle Income,1.1,8.0,67,43.0,66.0
+Bolivia,BOL,Lower-Middle Income,1.6,13.0,81,26.8,65.6
+Indonesia,IDN,Upper-Middle Income,0.7,9.5,63,31.8,64.8
+India,IND,Lower-Middle Income,0.9,6.0,58,49.8,64.8
+Ukraine,UKR,Lower-Middle Income,3.0,14.2,91,47.8,64.5
+Peru,PER,Upper-Middle Income,1.6,12.8,73,29.4,62.5
+South Africa,ZAF,Upper-Middle Income,0.8,12.0,68,7.8,61.6
+Dominican Republic,DOM,Upper-Middle Income,2.1,10.0,72,42.3,61.2
+Algeria,DZA,Lower-Middle Income,1.7,8.5,66,32.6,59.3
+St. Helena,SHN,Upper-Middle Income,1.8,7.5,77,10.0,59.0
+Ecuador,ECU,Upper-Middle Income,2.2,11.4,70,31.5,57.4
+Mexico,MEX,Upper-Middle Income,2.5,10.5,64,41.2,54.5
+Thailand,THA,Upper-Middle Income,1.0,7.2,53,10.8,54.0
+Jordan,JOR,Lower-Middle Income,2.6,6.5,68,28.4,53.1
+Colombia,COL,Upper-Middle Income,2.4,11.2,64,14.8,50.0
+Türkiye,TUR,Upper-Middle Income,2.2,5.4,57,16.8,48.6
+Brazil,BRA,Upper-Middle Income,2.4,11.0,55,25.1,48.0
+Malaysia,MYS,Upper-Middle Income,2.3,6.8,49,35.2,48.0
+Russia,RUS,Upper-Middle Income,3.8,7.8,65,36.8,45.0
+Argentina,ARG,Upper-Middle Income,4.1,9.2,71,24.6,43.2
+Costa Rica,CRI,Upper-Middle Income,3.1,9.6,54,21.6,41.9
+Chile,CHL,High Income,3.0,9.8,47,30.8,41.3
+Kazakhstan,KAZ,Upper-Middle Income,4.0,7.5,62,31.0,41.1
+Hong Kong,HKG,High Income,2.1,4.8,32,30.2,40.7
+Belarus,BLR,Upper-Middle Income,4.6,7.0,69,27.5,39.4
+Hungary,HUN,High Income,3.3,8.4,50,24.8,39.4
+Taiwan,TWN,High Income,2.2,2.0,31,28.1,39.2
+United States,USA,High Income,2.7,9.2,45,11.1,38.6
+Canada,CAN,High Income,2.8,12.4,44,14.9,38.2
+Romania,ROU,High Income,3.5,7.2,52,19.8,37.9
+Bulgaria,BGR,High Income,4.3,6.2,56,36.4,37.4
+United Kingdom,GBR,High Income,3.2,10.4,48,14.6,37.1
+South Korea,KOR,High Income,2.6,2.2,32,29.1,37.0
+Poland,POL,High Income,3.4,9.5,48,20.4,36.9
+Japan,JPN,High Income,2.6,2.5,33,12.9,34.2
+New Zealand,NZL,High Income,3.6,8.5,46,12.1,32.9
+Saudi Arabia,SAU,High Income,2.9,4.2,34,14.1,32.8
+Belgium,BEL,High Income,3.3,4.5,38,17.9,32.6
+Singapore,SGP,High Income,2.8,3.0,26,26.4,32.4
+France,FRA,High Income,3.4,7.4,41,9.2,31.5
+Israel,ISR,High Income,3.7,6.4,40,21.0,31.3
+United Arab Emirates,ARE,High Income,2.9,3.5,29,12.8,30.3
+Finland,FIN,High Income,3.6,8.8,38,16.2,30.1
+Italy,ITA,High Income,4.1,7.6,42,21.8,29.6
+Greece,GRC,High Income,6.3,5.5,49,33.5,28.8
+Ireland,IRL,High Income,4.1,7.8,43,11.5,28.0
+Australia,AUS,High Income,4.1,6.5,41,15.8,27.9
+Spain,ESP,High Income,4.5,8.9,43,21.4,27.1
+Netherlands,NLD,High Income,3.9,4.6,37,9.6,26.3
+Czechia,CZE,High Income,4.3,6.8,41,14.2,26.2
+Portugal,PRT,High Income,5.6,8.0,45,28.9,26.0
+Germany,DEU,High Income,4.5,5.2,39,12.4,23.5
+Sweden,SWE,High Income,4.3,8.2,35,13.2,23.3
+Switzerland,CHE,High Income,4.4,4.0,28,22.4,21.3
+Denmark,DNK,High Income,4.4,5.8,30,13.6,20.4
+Austria,AUT,High Income,5.4,4.8,36,17.5,19.7
+Norway,NOR,High Income,5.2,6.9,34,14.0,18.1

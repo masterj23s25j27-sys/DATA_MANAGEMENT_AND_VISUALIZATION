@@ -1,0 +1,51 @@
+﻿query_x,search interest,increase percent,normalized_query,query_id,query_y,search_interest,increase_percent,clinical_intent_category,detected_language,_merge
+american diabetes association,1,-80%,american diabetes association,Q-038,american diabetes association,1,-80,Patient Guidelines & Lifestyle Management,English / International,both
+cukrzyca,1,6%,cukrzyca,Q-041,cukrzyca,1,6,Patient Guidelines & Lifestyle Management,Polish,both
+diabete,8,3%,diabete,Q-005,diabete,8,3,Core Disease Awareness & Subtypes,English / International,both
+diabetes,100,-20%,diabetes,Q-001,diabetes,100,-20,Core Disease Awareness & Subtypes,English / International,both
+diabetes 2,13,-30%,diabetes 2,Q-004,diabetes 2,13,-30,Core Disease Awareness & Subtypes,English / International,both
+diabetes canada,1,-60%,diabetes canada,Q-043,diabetes canada,1,-60,Patient Guidelines & Lifestyle Management,English / International,both
+diabetes gestacional,1,20%,diabetes gestacional,Q-036,diabetes gestacional,1,20,Maternal & Gestational Care,Spanish / Portuguese,both
+diabetes meaning,1,-60%,diabetes meaning,Q-029,diabetes meaning,1,-60,Core Disease Awareness & Subtypes,English / International,both
+diabetes medication,1,-30%,diabetes medication,Q-034,diabetes medication,1,-30,Medication & Supply Lookup,English / International,both
+diabetes medicine,1,-40%,diabetes medicine,Q-039,diabetes medicine,1,-40,Medication & Supply Lookup,English / International,both
+diabetes mellitus,4,-20%,diabetes mellitus,Q-015,diabetes mellitus,4,-20,Core Disease Awareness & Subtypes,English / International,both
+diabetes symptoms,4,-40%,diabetes symptoms,Q-012,diabetes symptoms,4,-40,"Diagnostics, Biomarkers & Symptoms",English / International,both
+diabetes test,3,-30%,diabetes test,Q-016,diabetes test,3,-30,"Diagnostics, Biomarkers & Symptoms",English / International,both
+diabetes tipo 1,1,0%,diabetes tipo 1,Q-044,diabetes tipo 1,1,0,Core Disease Awareness & Subtypes,Spanish / Portuguese,both
+diabetes tipo 2,2,10%,diabetes tipo 2,Q-023,diabetes tipo 2,2,10,Core Disease Awareness & Subtypes,Spanish / Portuguese,both
+diabetes typ 2,1,10%,diabetes typ 2,Q-046,diabetes typ 2,1,10,Core Disease Awareness & Subtypes,German / Nordic,both
+diabetes type 1,5,-20%,diabetes type 1,Q-009,diabetes type 1,5,-20,Core Disease Awareness & Subtypes,English / International,both
+diabetes type 2,7,-30%,diabetes type 2,Q-007,diabetes type 2,7,-30,Core Disease Awareness & Subtypes,English / International,both
+diabetes uk,1,-60%,diabetes uk,Q-032,diabetes uk,1,-60,Patient Guidelines & Lifestyle Management,English / International,both
+diabetic,27,-10%,diabetic,Q-002,diabetic,27,-10,Core Disease Awareness & Subtypes,English / International,both
+diabetic diet,1,-10%,diabetic diet,Q-050,diabetic diet,1,-10,Patient Guidelines & Lifestyle Management,English / International,both
+diabetic foot,1,-40%,diabetic foot,Q-026,diabetic foot,1,-40,Long-Term Complications & Side Effects,English / International,both
+diabetic ketoacidosis,1,-40%,diabetic ketoacidosis,Q-037,diabetic ketoacidosis,1,-40,Long-Term Complications & Side Effects,English / International,both
+diabetic neuropathy,1,-50%,diabetic neuropathy,Q-035,diabetic neuropathy,1,-50,Long-Term Complications & Side Effects,English / International,both
+diabetic retinopathy,2,-20%,diabetic retinopathy,Q-022,diabetic retinopathy,2,-20,Long-Term Complications & Side Effects,English / International,both
+diabetis,1,20%,diabetis,Q-025,diabetis,1,20,Core Disease Awareness & Subtypes,English / International,both
+dm,2,10%,dm,Q-018,dm,2,10,Core Disease Awareness & Subtypes,English / International,both
+gestational diabetes,4,-30%,gestational diabetes,Q-011,gestational diabetes,4,-30,Maternal & Gestational Care,English / International,both
+hba1c,1,-40%,hba1c,Q-031,hba1c,1,-40,"Diagnostics, Biomarkers & Symptoms",English / International,both
+hypoglycemia,1,-60%,hypoglycemia,Q-033,hypoglycemia,1,-60,Long-Term Complications & Side Effects,English / International,both
+insulin,4,-30%,insulin,Q-013,insulin,4,-30,Medication & Supply Lookup,English / International,both
+mellitus,4,-10%,mellitus,Q-014,mellitus,4,-10,Core Disease Awareness & Subtypes,English / International,both
+metformin,1,-40%,metformin,Q-030,metformin,1,-40,Medication & Supply Lookup,English / International,both
+ozempic,1,-20%,ozempic,Q-047,ozempic,1,-20,Medication & Supply Lookup,English / International,both
+pre diabetes,1,3%,pre diabetes,Q-027,pre diabetes,1,3,Core Disease Awareness & Subtypes,English / International,both
+pregnancy diabetes,2,-50%,pregnancy diabetes,Q-019,pregnancy diabetes,2,-50,Maternal & Gestational Care,English / International,both
+que es diabetes,1,30%,que es diabetes,Q-028,que es diabetes,1,30,Core Disease Awareness & Subtypes,Spanish / Portuguese,both
+que es la diabetes,1,40%,que es la diabetes,Q-045,que es la diabetes,1,40,Core Disease Awareness & Subtypes,Spanish / Portuguese,both
+signs of diabetes,1,-10%,signs of diabetes,Q-024,signs of diabetes,1,-10,"Diagnostics, Biomarkers & Symptoms",English / International,both
+symptoms of diabetes,2,-50%,symptoms of diabetes,Q-020,symptoms of diabetes,2,-50,"Diagnostics, Biomarkers & Symptoms",English / International,both
+typ 2 diabetes,1,10%,typ 2 diabetes,Q-048,typ 2 diabetes,1,10,Core Disease Awareness & Subtypes,German / Nordic,both
+type 1 diabetes,4,-10%,type 1 diabetes,Q-010,type 1 diabetes,4,-10,Core Disease Awareness & Subtypes,English / International,both
+type 2 diabetes,7,-20%,type 2 diabetes,Q-006,type 2 diabetes,7,-20,Core Disease Awareness & Subtypes,English / International,both
+what is diabetes,6,-20%,what is diabetes,Q-008,what is diabetes,6,-20,Core Disease Awareness & Subtypes,English / International,both
+what is type 2 diabetes,1,6%,what is type 2 diabetes,Q-040,what is type 2 diabetes,1,6,Core Disease Awareness & Subtypes,English / International,both
+диабет,2,10%,диабет,Q-021,диабет,2,10,Core Disease Awareness & Subtypes,Russian / Cyrillic,both
+сахарный диабет,1,20%,сахарный диабет,Q-049,сахарный диабет,1,20,Core Disease Awareness & Subtypes,Russian / Cyrillic,both
+السكري,3,20%,السكري,Q-017,السكري,3,20,Core Disease Awareness & Subtypes,Arabic,both
+糖尿病,14,0%,糖尿病,Q-003,糖尿病,14,0,Core Disease Awareness & Subtypes,Japanese / Chinese (CJK),both
+糖尿病 症状,1,7%,糖尿病 症状,Q-042,糖尿病 症状,1,7,"Diagnostics, Biomarkers & Symptoms",Japanese / Chinese (CJK),both
