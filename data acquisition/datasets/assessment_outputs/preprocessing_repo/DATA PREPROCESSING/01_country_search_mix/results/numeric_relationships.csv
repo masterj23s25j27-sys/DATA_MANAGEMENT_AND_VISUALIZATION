@@ -1,0 +1,29 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+pearson_numeric,Diabetes,Anxiety,-0.525488,70,linear association; descriptive only
+pearson_numeric,Anxiety,Obesity,-0.358248,70,linear association; descriptive only
+pearson_numeric,Hypertension,Obesity,-0.323549,70,linear association; descriptive only
+pearson_numeric,Asthma,Chronic Obstructive Pulmonary Disease,0.256935,70,linear association; descriptive only
+pearson_numeric,Anxiety,Asthma,-0.251571,70,linear association; descriptive only
+pearson_numeric,Anxiety,Hypertension,-0.251,70,linear association; descriptive only
+pearson_numeric,Anxiety,Coronary artery disease,-0.244306,70,linear association; descriptive only
+pearson_numeric,Diabetes,Obesity,-0.23354,70,linear association; descriptive only
+pearson_numeric,Chronic Obstructive Pulmonary Disease,Coronary artery disease,0.233197,70,linear association; descriptive only
+pearson_numeric,Diabetes,Asthma,-0.221058,70,linear association; descriptive only
+pearson_numeric,Diabetes,Chronic Obstructive Pulmonary Disease,-0.217052,70,linear association; descriptive only
+pearson_numeric,Asthma,Coronary artery disease,0.163667,70,linear association; descriptive only
+pearson_numeric,Diabetes,Coronary artery disease,-0.162563,70,linear association; descriptive only
+pearson_numeric,Asthma,Obesity,0.161723,70,linear association; descriptive only
+pearson_numeric,Obesity,Coronary artery disease,0.161051,70,linear association; descriptive only
+pearson_numeric,Diabetes,Depression,-0.157035,70,linear association; descriptive only
+pearson_numeric,Depression,Obesity,-0.147152,70,linear association; descriptive only
+pearson_numeric,Hypertension,Coronary artery disease,0.142485,70,linear association; descriptive only
+pearson_numeric,Anxiety,Depression,-0.13797,70,linear association; descriptive only
+pearson_numeric,Chronic Obstructive Pulmonary Disease,Obesity,-0.112028,70,linear association; descriptive only
+pearson_numeric,Depression,Hypertension,0.09872,70,linear association; descriptive only
+pearson_numeric,Diabetes,Hypertension,-0.04913,70,linear association; descriptive only
+pearson_numeric,Hypertension,Chronic Obstructive Pulmonary Disease,-0.047091,70,linear association; descriptive only
+pearson_numeric,Depression,Chronic Obstructive Pulmonary Disease,-0.0429,70,linear association; descriptive only
+pearson_numeric,Depression,Coronary artery disease,-0.042331,70,linear association; descriptive only
+pearson_numeric,Hypertension,Asthma,0.022825,70,linear association; descriptive only
+pearson_numeric,Depression,Asthma,0.014157,70,linear association; descriptive only
+pearson_numeric,Anxiety,Chronic Obstructive Pulmonary Disease,0.004045,70,linear association; descriptive only

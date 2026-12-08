@@ -1,0 +1,16 @@
+﻿speech_page,id,raw_id,metric,subject,geography,period,value,unit,interpretation
+page 4,1,1194,coverage,Monthly observations,England,Nov 2021–Nov 2026,61.0,months,Reported by the speech. Underlying extract absent from supplied workspace.
+page 4,2,1194,coverage,Daily observations,Worldwide,Aug–Nov 2026,90.0,days,Reported by the speech. Underlying extract absent from supplied workspace.
+page 4,3,1194,coverage,Regional coverage,,,70.0,regions,Reported by the speech. Underlying extract absent from supplied workspace.
+page 4,4,1194,coverage,Related queries,,,50.0,queries,Reported by the speech. Underlying extract absent from supplied workspace.
+page 10,5,1200,quality,Regional rows passing share check,,,70.0,rows,Reported by the speech. Underlying extract absent from supplied workspace.
+page 11,6,1201,quality,Topics per regional row,,,8.0,topics,Reported by the speech. Underlying extract absent from supplied workspace.
+page 11,7,1201,quality,Expected regional share sum,,,100.0,%,Reported by the speech. Underlying extract absent from supplied workspace.
+page 14,8,1204,window,Baseline window excluding 19–21 Sep,Worldwide,Aug–Nov 2026,87.0,days,Reported by the speech. Underlying extract absent from supplied workspace.
+page 14,9,1204,search_ratio,Coronary artery disease,Worldwide,19–21 Sep 2026,3.83,×,Reported by the speech. Underlying extract absent from supplied workspace.
+page 14,10,1204,search_ratio,Depression,Worldwide,19–21 Sep 2026,3.12,×,Reported by the speech. Underlying extract absent from supplied workspace.
+page 14,11,1204,search_ratio,Obesity,Worldwide,19–21 Sep 2026,3.0,×,Reported by the speech. Underlying extract absent from supplied workspace.
+page 14,12,1204,search_ratio,Anxiety,Worldwide,19–21 Sep 2026,2.86,×,Reported by the speech. Underlying extract absent from supplied workspace.
+page 15,13,1205,search_index,"Coronary artery disease, window mean",Worldwide,19–21 Sep 2026,7.7,index,Reported by the speech. Underlying extract absent from supplied workspace.
+page 15,14,1205,search_index,"Coronary artery disease, baseline median",Worldwide,Other 87 days,2.0,index,Reported by the speech. Underlying extract absent from supplied workspace.
+page 18,15,1208,window,Approximate reversion time,Worldwide,Sep 2026,48.0,hours,Reported by the speech. Underlying extract absent from supplied workspace.

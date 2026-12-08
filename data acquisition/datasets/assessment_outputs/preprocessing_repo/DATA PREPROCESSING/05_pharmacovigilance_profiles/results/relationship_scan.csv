@@ -1,0 +1,37 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+pearson_numeric,incidence_1yr_pct,incidence_3yr_pct,0.967804,20,linear association; descriptive only
+pearson_numeric,incidence_3yr_pct,incidence_5_to_10yr_pct,0.930203,20,linear association; descriptive only
+eta_numeric_by_category,severity_classification,hospitalisation_per_10k_patient_yrs,0.878172,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,onset_horizon,discontinuation_rate_pct,0.858199,20,category separation of numeric values; descriptive only
+pearson_numeric,incidence_1yr_pct,incidence_5_to_10yr_pct,0.831866,20,linear association; descriptive only
+eta_numeric_by_category,severity_classification,incidence_5_to_10yr_pct,0.816885,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,onset_horizon,incidence_5_to_10yr_pct,0.808727,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,onset_horizon,incidence_3yr_pct,0.790784,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,onset_horizon,hospitalisation_per_10k_patient_yrs,0.757735,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,onset_horizon,incidence_1yr_pct,0.752166,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,disease_target,faers_mhra_reports_count,0.709619,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,severity_classification,incidence_3yr_pct,0.705312,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,onset_horizon,faers_mhra_reports_count,0.670616,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,disease_target,discontinuation_rate_pct,0.655285,20,category separation of numeric values; descriptive only
+eta_numeric_by_category,severity_classification,incidence_1yr_pct,0.644394,20,category separation of numeric values; descriptive only
+cramers_v_categorical,disease_target,severity_classification,0.603561,20,categorical association; descriptive only
+pearson_numeric,incidence_3yr_pct,discontinuation_rate_pct,0.59428,20,linear association; descriptive only
+eta_numeric_by_category,disease_target,incidence_1yr_pct,0.590069,20,category separation of numeric values; descriptive only
+cramers_v_categorical,onset_horizon,severity_classification,0.584726,20,categorical association; descriptive only
+eta_numeric_by_category,severity_classification,faers_mhra_reports_count,0.535632,20,category separation of numeric values; descriptive only
+pearson_numeric,incidence_1yr_pct,discontinuation_rate_pct,0.532252,20,linear association; descriptive only
+eta_numeric_by_category,severity_classification,discontinuation_rate_pct,0.521028,20,category separation of numeric values; descriptive only
+cramers_v_categorical,disease_target,onset_horizon,0.496416,20,categorical association; descriptive only
+eta_numeric_by_category,disease_target,incidence_3yr_pct,0.488277,20,category separation of numeric values; descriptive only
+pearson_numeric,incidence_5_to_10yr_pct,discontinuation_rate_pct,0.486741,20,linear association; descriptive only
+pearson_numeric,incidence_1yr_pct,faers_mhra_reports_count,0.413985,20,linear association; descriptive only
+pearson_numeric,incidence_3yr_pct,faers_mhra_reports_count,0.379478,20,linear association; descriptive only
+pearson_numeric,incidence_5_to_10yr_pct,faers_mhra_reports_count,0.374277,20,linear association; descriptive only
+eta_numeric_by_category,disease_target,incidence_5_to_10yr_pct,0.371367,20,category separation of numeric values; descriptive only
+pearson_numeric,hospitalisation_per_10k_patient_yrs,discontinuation_rate_pct,-0.364886,20,linear association; descriptive only
+eta_numeric_by_category,disease_target,hospitalisation_per_10k_patient_yrs,0.303512,20,category separation of numeric values; descriptive only
+pearson_numeric,faers_mhra_reports_count,hospitalisation_per_10k_patient_yrs,0.227389,20,linear association; descriptive only
+pearson_numeric,incidence_1yr_pct,hospitalisation_per_10k_patient_yrs,0.150855,20,linear association; descriptive only
+pearson_numeric,incidence_5_to_10yr_pct,hospitalisation_per_10k_patient_yrs,0.120231,20,linear association; descriptive only
+pearson_numeric,incidence_3yr_pct,hospitalisation_per_10k_patient_yrs,0.112024,20,linear association; descriptive only
+pearson_numeric,faers_mhra_reports_count,discontinuation_rate_pct,0.008464,20,linear association; descriptive only

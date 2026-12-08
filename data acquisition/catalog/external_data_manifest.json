@@ -1,0 +1,44 @@
+{
+  "retrieved_on": "2026-11-18",
+  "datasets": [
+    {
+      "name": "Diabetes 130 US hospitals for years 1999–2008",
+      "provider": "Kaggle dataset 3724, brandao/diabetes; original source UCI Machine Learning Repository",
+      "files": [
+        "kaggle/diabetes_130_us_hospitals.zip",
+        "kaggle/diabetes_130_us_hospitals/diabetic_data.csv",
+        "kaggle/diabetes_130_us_hospitals/description.pdf",
+        "kaggle/kaggle_dataset_metadata.json"
+      ],
+      "rows": 101766,
+      "license": "CC0: Public Domain as reported in Kaggle metadata. UCI original dataset page currently identifies CC BY 4.0; preserve attribution and consult both source pages.",
+      "coverage": "130 US hospitals/integrated delivery networks, inpatient diabetic encounters, 1999–2008.",
+      "use_and_limits": "Separate historical descriptive example only. De-identified encounter data; cannot be joined to aggregate country data or used for current care, prevalence, procurement, or clinical prediction."
+    },
+    {
+      "name": "Diabetes prevalence (% population ages 20–79), WDI indicator SH.STA.DIAB.ZS",
+      "provider": "World Bank World Development Indicators; indicator source International Diabetes Federation",
+      "files": [
+        "open_sources/world_bank_diabetes_prevalence_raw.json",
+        "open_sources/world_bank_diabetes_prevalence.csv",
+        "open_sources/world_bank_country_metadata_raw.json"
+      ],
+      "rows": 17226,
+      "coverage": "Country/economy by year; 17,226 records in this snapshot. Includes regional aggregates, identified in the CSV and excluded from country-only notebook charts/joins. Values and coverage vary by country/year.",
+      "license": "CC BY 4.0 plus World Bank Dataset Terms. Attribute World Bank and the International Diabetes Federation as the indicator source.",
+      "use_and_limits": "Country-level prevalence comparator to relative search composition. Modeled indicator, ages 20–79; country years and coverage differ."
+    },
+    {
+      "name": "Medical doctors per 10,000 population, WHO GHO indicator HWF_0001",
+      "provider": "World Health Organization Global Health Observatory OData API",
+      "files": [
+        "open_sources/who_medical_doctors_per_10000_raw.json",
+        "open_sources/who_medical_doctors_per_10000.csv"
+      ],
+      "rows": 3693,
+      "coverage": "Country code by observation year; 3,693 source observations. Availability and latest year vary.",
+      "license": "WHO Dataset Terms and Conditions; attribution to WHO required. Review the terms for the particular indicator and any third-party-attributed data.",
+      "use_and_limits": "Country-level workforce comparator. Values may reflect different reporting years, public/private coverage and national reporting methods."
+    }
+  ]
+}

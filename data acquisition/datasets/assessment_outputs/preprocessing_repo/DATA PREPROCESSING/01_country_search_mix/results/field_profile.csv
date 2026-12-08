@@ -1,0 +1,10 @@
+field,inferred_type,rows,missing,missing_pct,unique_values,min,max,mean,top_values
+Region,categorical/text,70,0,0,70,,,,Jordan (1) | Egypt (1) | Saudi Arabia (1) | Iraq (1) | Syria (1)
+Diabetes,numeric,70,0,0,31,8,60,35.6857,34 (7) | 33 (5) | 31 (5) | 39 (4) | 38 (4)
+Anxiety,numeric,70,0,0,23,5,84,19.2857,18 (10) | 16 (6) | 15 (6) | 19 (5) | 13 (4)
+Depression,numeric,70,0,0,16,2,17,10.9429,11 (9) | 12 (9) | 10 (8) | 9 (8) | 13 (7)
+Hypertension,numeric,70,0,0,20,2,28,13.9143,13 (8) | 14 (8) | 10 (6) | 15 (6) | 19 (6)
+Asthma,numeric,70,0,0,13,1,15,7.1143,6 (20) | 7 (14) | 8 (9) | 5 (8) | 9 (6)
+Chronic Obstructive Pulmonary Disease,numeric,70,0,0,11,0,10,3.4143,2 (19) | 3 (17) | 4 (9) | 1 (7) | 7 (5)
+Obesity,numeric,70,0,0,14,1,50,8.1,6 (18) | 7 (11) | 5 (10) | 8 (6) | 12 (5)
+Coronary artery disease,numeric,70,0,0,7,0,8,1.5429,1 (39) | 2 (17) | 3 (6) | 0 (5) | 8 (1)

@@ -1,0 +1,10 @@
+field,inferred_type,rows,missing,missing_pct,unique_values,min,max,mean,top_values
+country_code,categorical/text,3693,0,0,205,,,,IRL (35) | MYS (35) | TKM (35) | NZL (35) | ISR (35)
+country_group,categorical/text,3693,11,0.3,6,,,,Europe (1624) | Africa (585) | Americas (498) | Western Pacific (451) | Eastern Mediterranean (348)
+year,numeric,3693,0,0,35,1990,2024,2009.4005,2018 (154) | 2020 (145) | 2017 (141) | 2019 (140) | 2022 (138)
+indicator_code,categorical/text,3693,0,0,1,,,,HWF_0001 (3693)
+occupation_dimension,categorical/text,3693,3693,100,0,,,,
+value,numeric,3693,0,0,2465,0.13,95.42,20.9147,0.45 (8) | 0.26 (6) | 0.6 (6) | 0.82 (6) | 0.88 (6)
+value_numeric,numeric,3693,0,0,2465,0.13,95.42,20.9147,0.45 (8) | 0.26 (6) | 0.6 (6) | 0.82 (6) | 0.88 (6)
+source_comment,categorical/text,3693,11,0.3,1,,,,"NHWA data portal, December 2025 update; https://apps.who.int/nhwaportal/ (3682)"
+source_record_date,date,3693,0,0,2,,,,2026-01-23T13:29:16.4+01:00 (3682) | 2026-03-11T08:54:21.983+01:00 (11)

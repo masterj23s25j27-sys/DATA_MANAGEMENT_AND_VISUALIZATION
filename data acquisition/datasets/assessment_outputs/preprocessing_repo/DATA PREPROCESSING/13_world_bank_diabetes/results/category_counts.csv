@@ -1,0 +1,16 @@
+field,category,count
+region,Europe & Central Asia,3828
+region,Sub-Saharan Africa,3168
+region,Aggregates,2904
+region,Latin America & Caribbean,2772
+region,East Asia & Pacific,2442
+region,"Middle East, North Africa, Afghanistan & Pakistan",1518
+region,South Asia,396
+region,North America,198
+income_level,High income,5676
+income_level,Upper middle income,3894
+income_level,Lower middle income,3102
+income_level,Aggregates,2904
+income_level,Low income,1650
+is_aggregate,false,14322
+is_aggregate,true,2904

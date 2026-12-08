@@ -1,0 +1,13 @@
+field,inferred_type,rows,missing,missing_pct,unique_values,min,max,mean,top_values
+Region,categorical/text,70,0,0,70,,,,Jordan (1) | Egypt (1) | Saudi Arabia (1) | Iraq (1) | Syria (1)
+ISO_Code,categorical/text,70,0,0,70,,,,JOR (1) | EGY (1) | SAU (1) | IRQ (1) | SYR (1)
+Income_Group,categorical/text,70,0,0,4,,,,High Income (34) | Upper-Middle Income (21) | Lower-Middle Income (14) | Low Income (1)
+Physicians_Per_1000_Pop,numeric,70,0,0,41,0.2,6.3,2.7471,4.1 (4) | 2.6 (3) | 0.8 (3) | 0.7 (3) | 4.3 (3)
+Nurses_Per_1000_Pop,numeric,70,0,0,57,0.5,18.4,6.1857,1.9 (3) | 1.5 (3) | 1.6 (3) | 3.2 (2) | 1.4 (2)
+Pharmacists_Per_10000_Pop,numeric,70,0,0,53,0.8,19.8,7.0486,7.8 (4) | 9.6 (2) | 6.8 (2) | 5.2 (2) | 9.1 (2)
+Endocrinologists_Per_100k,numeric,70,0,0,38,0,6.8,2.9543,3.9 (5) | 1.9 (3) | 1.4 (3) | 4.2 (3) | 5.1 (3)
+Psychiatrists_Per_100k,numeric,70,0,0,60,0,52,9.485,1.8 (3) | 0.5 (2) | 1.6 (2) | 0.7 (2) | 11.2 (2)
+Avg_GP_Wait_Days,numeric,70,0,0,57,2,17.5,8.6214,6.5 (2) | 8.5 (2) | 7.2 (2) | 8.0 (2) | 9.5 (2)
+Medicine_Shortage_Vulnerability_Index,numeric,70,0,0,58,26,94,56.3143,41 (3) | 68 (2) | 34 (2) | 49 (2) | 64 (2)
+Out_Of_Pocket_Health_Spend_Pct,numeric,70,0,0,70,7.8,73,28.5629,28.4 (1) | 59.2 (1) | 14.1 (1) | 48.5 (1) | 64.0 (1)
+EHR_Pharmacovigilance_Maturity,categorical/text,70,0,0,4,,,,High (34) | Moderate (18) | Emerging (15) | Low (3)

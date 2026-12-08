@@ -1,0 +1,27 @@
+field,category,count
+disease_target,Diabetes,6
+disease_target,Obesity,2
+disease_target,Anxiety,2
+disease_target,Depression,2
+disease_target,Hypertension,2
+disease_target,Asthma,2
+disease_target,Chronic Obstructive Pulmonary Disease,2
+disease_target,Coronary artery disease,2
+onset_horizon,1 to 10 Years,6
+onset_horizon,3 to 10 Years,4
+onset_horizon,1 to 5 Years,3
+onset_horizon,2 to 10 Years,3
+onset_horizon,2 to 5 Years,1
+onset_horizon,5 to 10 Years,1
+onset_horizon,2 to 8 Years,1
+onset_horizon,1 to 8 Years,1
+severity_classification,Moderate,5
+severity_classification,Moderate to Severe,4
+severity_classification,Severe,4
+severity_classification,Severe / Black-Box Warning,1
+severity_classification,Critical / Life-Threatening,1
+severity_classification,Severe / Boxed Warning,1
+severity_classification,Severe in Comorbid Asthma/Diabetes,1
+severity_classification,Mild to Moderate,1
+severity_classification,Critical (Asthma Mortality Signal),1
+severity_classification,Critical,1

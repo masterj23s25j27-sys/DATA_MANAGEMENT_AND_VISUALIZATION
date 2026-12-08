@@ -1,0 +1,28 @@
+field,category,count
+dataset_name,by_region_Worldwide_20260814-1725_20261114-1725.csv,1
+dataset_name,time_series_Worldwide_20260814-1725_20261114-1725.csv,1
+dataset_name,time_series_GB-ENG_20211114-1716_20261114-1716.csv,1
+dataset_name,searched_with_top-searches_queries_Worldwide_20260814-1725_20261114-1725.csv,1
+dataset_name,medicines_and_supply_chain.csv + OpenFDA/MHRA,1
+dataset_name,long_term_side_effects_pharmacovigilance.csv,1
+quality_dimension,Representativeness & Validity,1
+quality_dimension,Accuracy & Anomaly Detection,1
+quality_dimension,Consistency & Structural Break,1
+quality_dimension,Uniqueness & Semantic Duplication,1
+quality_dimension,Completeness & Timeliness,1
+quality_dimension,Bias & Under-Reporting (Provenance),1
+severity_level,High,3
+severity_level,Medium,2
+severity_level,Low,1
+issue_detected_and_evidence,"Compositional row-sum constraint: Every country's 8 disease values sum to 100% (e.g., Ukraine: Anxiety=84%, Diabetes=8%; Iran: Obesity=50%, Diabetes=14%; Thailand: Obesity=43%). These are relative search shares within a country, NOT epidemiological disease prevalence.",1
+issue_detected_and_evidence,"Synchronised global spike on 2026-09-19 to 2026-09-21: Anxiety jumps from 44 to 100, Diabetes from 54 to 89, Depression from 24 to 59, and Obesity from 15 to 35 simultaneously across 72 hours.",1
+issue_detected_and_evidence,"Structural step-change in COPD and Obesity in England: COPD jumps from 12 (May 2025) to 29 (Mar 2026) and Obesity surges from 11 (Nov 2024) to 29 (Aug 2026), while Diabetes hits peak 100 in Mar 2026.",1
+issue_detected_and_evidence,"Multilingual and syntactic fragmentation across 50 rows: 'diabetes' (100), '糖尿病' (14), 'السكري' (3), 'диабет' (2), 'cukrzyca' (1), plus spelling variants ('diabetis', 'diabete') and string-formatted percentages ('-20%').",1
+issue_detected_and_evidence,"Medicine shortage reporting lags by 14-30 days in national portals, and primary care prescribing data (NHSBSA) is published monthly with a 6-week lag compared to daily Google Trends.",1
+issue_detected_and_evidence,"Spontaneous ADR reporting systems (MHRA Yellow Card / FDA FAERS) suffer from the Weber Effect (reporting surges after media attention, e.g. GLP-1 gastroparesis) and chronic under-reporting of slow-onset 5-10 year effects (e.g. Metformin B12 deficiency or Statin-induced diabetes).",1
+technical_or_analytical_remediation,Normalise against WHO GHO clinical prevalence rates and OECD physician capacity before cross-country comparison; never treat row percentages as absolute morbidity.,1
+technical_or_analytical_remediation,Apply 7-day rolling median and Hampel filter (MAD outlier detection) in the ETL pipeline to separate media/campaign search shocks from true clinical demand changes.,1
+technical_or_analytical_remediation,Cross-validate with NHSBSA OpenPrescribing data (GLP-1 Mounjaro/Wegovy rollout in 2025-26 and winter respiratory triple-therapy prescribing) to verify whether search surges reflect clinical prescribing demand.,1
+technical_or_analytical_remediation,Strip '%' signs and cast to integer; map all 50 queries into 5 canonical clinical intent taxonomies (1. Disease Diagnosis,1
+technical_or_analytical_remediation,Implement a Lambda/Medallion architecture where daily Google Trends medication queries ('ozempic',1
+technical_or_analytical_remediation,Combine spontaneous FAERS/Yellow Card counts with longitudinal cohort incidence rates (1yr,1

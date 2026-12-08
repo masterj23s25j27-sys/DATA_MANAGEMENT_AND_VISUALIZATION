@@ -1,0 +1,239 @@
+{
+  "dataset": "Kaggle Diabetes 130 US Hospitals",
+  "source_file": "kaggle/diabetes_130_us_hospitals/diabetic_data.csv",
+  "rows": 101766,
+  "columns": 50,
+  "duplicates": 0,
+  "malformed_row_widths": 0,
+  "numeric_fields": [
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "diag_1",
+    "diag_2",
+    "number_diagnoses"
+  ],
+  "eligible_low_cardinality_fields": [
+    "race",
+    "gender",
+    "age",
+    "weight",
+    "max_glu_serum",
+    "A1Cresult",
+    "metformin",
+    "repaglinide",
+    "nateglinide",
+    "chlorpropamide",
+    "glimepiride",
+    "acetohexamide",
+    "glipizide",
+    "glyburide",
+    "tolbutamide",
+    "pioglitazone",
+    "rosiglitazone",
+    "acarbose",
+    "miglitol",
+    "troglitazone",
+    "tolazamide",
+    "insulin",
+    "glyburide-metformin",
+    "glipizide-metformin",
+    "glimepiride-pioglitazone",
+    "metformin-rosiglitazone",
+    "metformin-pioglitazone",
+    "change",
+    "diabetesMed",
+    "readmitted"
+  ],
+  "pearson_pair_count": 36,
+  "top_numeric_relationships": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "num_procedures",
+      "field_2": "num_medications",
+      "strength": 0.385767,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "num_lab_procedures",
+      "field_2": "num_medications",
+      "strength": 0.268161,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "number_emergency",
+      "field_2": "number_inpatient",
+      "strength": 0.266559,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "num_medications",
+      "field_2": "number_diagnoses",
+      "strength": 0.261526,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "diag_2",
+      "field_2": "number_diagnoses",
+      "strength": 0.154608,
+      "sample_n": 98872,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "num_lab_procedures",
+      "field_2": "number_diagnoses",
+      "strength": 0.152773,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "number_outpatient",
+      "field_2": "number_inpatient",
+      "strength": 0.107338,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "number_inpatient",
+      "field_2": "number_diagnoses",
+      "strength": 0.10471,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "number_outpatient",
+      "field_2": "number_diagnoses",
+      "strength": 0.094152,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "number_outpatient",
+      "field_2": "number_emergency",
+      "strength": 0.091459,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    }
+  ],
+  "limitations": "Historical, de-identified inpatient encounters from 130 US hospitals (1999–2008). Keep separate from country aggregates; not for current clinical decisions.",
+  "relationship_count": 731,
+  "relationship_counts": {
+    "pearson_numeric": 36,
+    "eta_numeric_by_category": 270,
+    "cramers_v_categorical": 425
+  },
+  "top_associations": [
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "insulin",
+      "field_2": "change",
+      "strength": 0.534855,
+      "sample_n": 101766,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "insulin",
+      "field_2": "diabetesMed",
+      "strength": 0.468908,
+      "sample_n": 101766,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "change",
+      "field_2": "diabetesMed",
+      "strength": 0.387526,
+      "sample_n": 101766,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "num_procedures",
+      "field_2": "num_medications",
+      "strength": 0.385767,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "metformin",
+      "field_2": "change",
+      "strength": 0.315403,
+      "sample_n": 101766,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "age",
+      "field_2": "number_diagnoses",
+      "strength": 0.271855,
+      "sample_n": 101766,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "num_lab_procedures",
+      "field_2": "num_medications",
+      "strength": 0.268161,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "number_emergency",
+      "field_2": "number_inpatient",
+      "strength": 0.266559,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "num_medications",
+      "field_2": "number_diagnoses",
+      "strength": 0.261526,
+      "sample_n": 101766,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "A1Cresult",
+      "field_2": "num_lab_procedures",
+      "strength": 0.256379,
+      "sample_n": 101766,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "insulin",
+      "field_2": "num_medications",
+      "strength": 0.248565,
+      "sample_n": 101766,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "change",
+      "field_2": "num_medications",
+      "strength": 0.246846,
+      "sample_n": 101766,
+      "interpretation": "category separation of numeric values; descriptive only"
+    }
+  ]
+}

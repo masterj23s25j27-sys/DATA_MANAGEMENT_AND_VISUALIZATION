@@ -1,0 +1,10 @@
+﻿{
+    "pipeline_status":  "SUCCESS",
+    "countries_joined":  70,
+    "compositional_100_pct_countries":  "70 of 70 countries sum to exactly 100%",
+    "top_searches_categorised":  50,
+    "gb_eng_monthly_observations":  61,
+    "worldwide_daily_observations":  90,
+    "worldwide_anomaly_window":  "2026-09-19 to 2026-09-21 (Simultaneous surge across Anxiety=100, Diabetes=89, Depression=59, Obesity=35)",
+    "gb_eng_structural_breaks":  "COPD surges +142% (12 in May 2025 to 29 in Mar 2026); Obesity surges +164% (11 in Nov 2024 to 29 in Aug 2026)"
+}

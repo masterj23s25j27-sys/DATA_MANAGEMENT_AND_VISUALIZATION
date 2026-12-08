@@ -1,0 +1,115 @@
+DATA SOURCES INCLUDED IN THIS REPOSITORY
+Retrieved: 2026-11-18 (external API snapshots)
+
+KAGGLE: DIABETES 130 US HOSPITALS (1999-2008)
+Dataset page: https://www.kaggle.com/datasets/brandao/diabetes
+Public Kaggle download API: https://www.kaggle.com/api/v1/datasets/download/brandao/diabetes
+Kaggle metadata API: https://www.kaggle.com/api/v1/datasets/view/brandao/diabetes
+Original UCI dataset page: https://archive.ics.uci.edu/dataset/296/diabetes%2B130-us%2Bhospitals%2Bfor%2Byears%2B1999-2008
+License shown by Kaggle metadata: CC0: Public Domain. UCI's current listing provides CC BY 4.0; cite the original dataset and follow applicable source terms. Kaggle description states records are de-identified inpatient encounters from 130 US hospitals and integrated delivery networks, 1999-2008. Not for care, modern prevalence, or country-level joins.
+
+WORLD BANK: DIABETES PREVALENCE
+Indicator page: https://data.worldbank.org/indicator/SH.STA.DIAB.ZS
+API snapshot endpoint: https://api.worldbank.org/v2/country/all/indicator/SH.STA.DIAB.ZS?format=json&per_page=20000
+Indicator metadata/methodology: https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SH.STA.DIAB.ZS
+License: CC BY 4.0 with World Bank dataset terms; attribute World Bank and International Diabetes Federation (indicator source).
+
+WHO GLOBAL HEALTH OBSERVATORY: MEDICAL DOCTORS PER 10,000
+Indicator detail: https://www.who.int/data/gho/data/indicators/indicator-details/GHO/medical-doctors-%28per-10-000-population%29
+OData API documentation: https://www.who.int/data/gho/info/gho-odata-api
+API snapshot endpoint: https://ghoapi.azureedge.net/api/HWF_0001
+WHO terms: https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions
+Indicator code HWF_0001. Value is reported by country/year; availability and source dates vary. Attribute WHO and check indicator-specific reuse terms.
+
+PROJECT-SUPPLIED DATA SOURCES
+Google Trends portal (source for four supplied relative search-interest exports): https://trends.google.com/
+Source files: project_datasets/by_region_Worldwide_*.csv, project_datasets/searched_with_top-searches_queries_*.csv, project_datasets/time_series_GB-ENG_*.csv, project_datasets/time_series_Worldwide_*.csv
+The other project_datasets files are curated project profiles or derived joins/audit outputs. Their limitations and candidate original sources are described in OPEN_SOURCE_DATASET_CATALOG.md. Do not treat curated values as raw verified official records.
+
+ADDITIONAL OPEN DATA LINKS FROM THE PROJECT CATALOG
+http://bioinf.xmu.edu.cn/ADReCS/
+http://sideeffects.embl.de/
+https://aact.ctti-clinicaltrials.org/
+https://acleddata.com/
+https://api.fda.gov/drug/drugshortages.json
+https://apps.who.int/nha/database
+https://atmosphere.copernicus.eu/
+https://clinicaltrials.gov/
+https://comtradeplus.un.org/
+https://cpicpgx.org/
+https://dailymed.nlm.nih.gov/dailymed/
+https://dailymed.nlm.nih.gov/dailymed/spl-resources-all-drug-labels.cfm
+https://data-explorer.oecd.org/
+https://databank.worldbank.org/source/world-development-indicators
+https://diabetesatlas.org/
+https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice
+https://digital.nhs.uk/data-and-information/publications/statistical/general-and-personal-medical-services
+https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data
+https://docs.openaq.org/
+https://drugcentral.org/
+https://dumps.wikimedia.org/other/pageviews/
+https://ec.europa.eu/eurostat/web/health/database
+https://europepmc.org/
+https://fingertips.phe.org.uk/
+https://fingertips.phe.org.uk/api
+https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html
+https://ghdx.healthdata.org/
+https://github.com/cpicpgx/cpic-data
+https://github.com/tatonetti-lab/onsides
+https://gnomad.broadinstitute.org/
+https://go.drugbank.com/
+https://isd.digital.nhs.uk/trud
+https://nwssp.nhs.wales/
+https://open.fda.gov/apis/drug/drugshortages/
+https://open.fda.gov/apis/drug/event/
+https://openaq.org/
+https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd
+https://openprescribing.net/
+https://openprescribing.net/api/
+https://ourworldindata.org/health-meta
+https://physionet.org/content/mimiciv/
+https://platform-docs.opentargets.org/data-access/datasets
+https://platform.opentargets.org/
+https://pubchem.ncbi.nlm.nih.gov/
+https://purplebooksearch.fda.gov/
+https://synthetichealth.github.io/synthea/
+https://tatonettilab.org/resources/nsides/
+https://trends.google.com/
+https://vizhub.healthdata.org/gbd-results/
+https://who-umc.org/vigibase/
+https://wikimedia.org/api/rest_v1/
+https://www.accessdata.fda.gov/scripts/drugshortages/
+https://www.adrreports.eu/
+https://www.ashp.org/drug-shortages
+https://www.atcddd.fhi.no/atc_ddd_index/
+https://www.cprd.com/
+https://www.ebi.ac.uk/chembl/
+https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/medicine-shortages-and-availability-issues
+https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/medicine-shortages-and-availability-issues/public-information-medicine-shortages
+https://www.fda.gov/drugs/drug-approvals-and-databases/approved-drug-products-therapeutic-equivalence-evaluations-orange-book
+https://www.gdeltproject.org/
+https://www.healthmapswales.wales/
+https://www.meddra.org/
+https://www.ncbi.nlm.nih.gov/clinvar/
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5187415/
+https://www.ncdrisc.org/
+https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/dictionary-medicines-and-devices-dmd
+https://www.nhsbsa.nhs.uk/statistical-collections/prescription-cost-analysis-england
+https://www.nice.org.uk/guidance
+https://www.nlm.nih.gov/research/umls/rxnorm/
+https://www.oecd.org/en/data/datasets/oecd-health-statistics.html
+https://www.opendata.nhs.scot/
+https://www.opendatani.gov.uk/
+https://www.opensafely.org/
+https://www.pharmgkb.org/
+https://www.publichealthscotland.scot/publications/dispenser-payments-and-prescription-cost-analysis/
+https://www.sps.nhs.uk/home/tools/medicines-supply-tool/
+https://www.ukbiobank.ac.uk/
+https://www.who.int/data/gho
+https://www.who.int/data/gho/data/indicators/indicator-details/GHO/medical-doctors-(per-10-000-population
+https://www.who.int/data/gho/info/gho-odata-api
+https://www.worldpop.org/
+https://yellowcard.mhra.gov.uk/idaps
+
+
+World Bank country metadata endpoint (labels and aggregate filtering): https://api.worldbank.org/v2/country?format=json&per_page=500

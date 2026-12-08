@@ -1,0 +1,7 @@
+field,inferred_type,rows,missing,missing_pct,unique_values,min,max,mean,top_values
+query_id,categorical/text,50,0,0,50,,,,Q-001 (1) | Q-002 (1) | Q-003 (1) | Q-004 (1) | Q-005 (1)
+query,categorical/text,50,0,0,50,,,,diabetes (1) | diabetic (1) | 糖尿病 (1) | diabetes 2 (1) | diabete (1)
+search_interest,numeric,50,0,0,12,1,100,5.12,1 (27) | 4 (6) | 2 (6) | 7 (2) | 3 (2)
+increase_percent,numeric,50,0,0,15,-80,40,-17.1,-20 (7) | -30 (6) | -40 (6) | -10 (5) | 10 (5)
+clinical_intent_category,categorical/text,50,0,0,6,,,,"Core Disease Awareness & Subtypes (26) | Diagnostics, Biomarkers & Symptoms (6) | Medication & Supply Lookup (5) | Long-Term Complications & Side Effects (5) | Patient Guidelines & Lifestyle Management (5)"
+detected_language,categorical/text,50,0,0,7,,,,English / International (37) | Spanish / Portuguese (5) | Japanese / Chinese (CJK) (2) | Russian / Cyrillic (2) | German / Nordic (2)

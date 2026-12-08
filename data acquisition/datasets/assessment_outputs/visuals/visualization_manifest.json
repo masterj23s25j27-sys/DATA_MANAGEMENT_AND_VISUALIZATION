@@ -1,0 +1,111 @@
+{
+  "generated_from": {
+    "region": "by_region_Worldwide_20260814-1725_20261114-1725.csv",
+    "gb_ts": "time_series_GB-ENG_20211114-1716_20261114-1716.csv",
+    "ww_ts": "time_series_Worldwide_20260814-1725_20261114-1725.csv",
+    "queries": "searched_with_top-searches_queries_Worldwide_20260814-1725_20261114-1725.csv",
+    "workforce": "data\\doctors_workforce_and_clinical_burden.csv",
+    "joined": "data\\master_country_disease_doctor_supply_joined.csv",
+    "medicines": "data\\medicines_and_supply_chain.csv",
+    "adr": "data\\long_term_side_effects_pharmacovigilance.csv",
+    "clean_queries": "data\\cleaned_top_searches_categorised.csv",
+    "audit": "data\\data_quality_audit_log.csv"
+  },
+  "quality_summary_json": "data\\data_quality_summary.json",
+  "tables_loaded": {
+    "region": {
+      "rows": 70,
+      "columns": 9
+    },
+    "gb_ts": {
+      "rows": 61,
+      "columns": 9
+    },
+    "ww_ts": {
+      "rows": 90,
+      "columns": 9
+    },
+    "queries": {
+      "rows": 50,
+      "columns": 3
+    },
+    "workforce": {
+      "rows": 70,
+      "columns": 12
+    },
+    "joined": {
+      "rows": 70,
+      "columns": 25
+    },
+    "medicines": {
+      "rows": 17,
+      "columns": 15
+    },
+    "adr": {
+      "rows": 20,
+      "columns": 16
+    },
+    "clean_queries": {
+      "rows": 50,
+      "columns": 6
+    },
+    "audit": {
+      "rows": 3,
+      "columns": 8
+    }
+  },
+  "chart_count": 50,
+  "charts": [
+    "01_uk_gb_eng_5yr_disease_trends.png",
+    "02_medicine_supply_shortage_matrix.png",
+    "03_long_term_side_effects_1_3_10yr.png",
+    "04_global_disease_vs_doctor_capacity.png",
+    "05_worldwide_anomaly_detection_sept2026.png",
+    "06_top_searches_multilingual_intent.png",
+    "07_medallion_data_architecture_diagram.png",
+    "08_england_all_disease_timeseries.png",
+    "09_england_period_change.png",
+    "10_england_trends_correlation.png",
+    "11_worldwide_all_disease_timeseries.png",
+    "12_worldwide_anomaly_review.png",
+    "13_worldwide_anomaly_counts.png",
+    "14_region_top20_heatmap.png",
+    "15_region_condition_mean_sd.png",
+    "16_region_row_sum_diagnostic.png",
+    "17_region_top_condition_counts.png",
+    "18_top_search_queries.png",
+    "19_queries_by_language.png",
+    "20_queries_by_intent.png",
+    "22_scatter_avg_gp_wait_days_anxiety.png",
+    "22_scatter_avg_gp_wait_days_depression.png",
+    "22_scatter_avg_gp_wait_days_diabetes.png",
+    "22_scatter_medicine_shortage_vulnerability_index_anxiety.png",
+    "22_scatter_medicine_shortage_vulnerability_index_depression.png",
+    "22_scatter_medicine_shortage_vulnerability_index_diabetes.png",
+    "22_scatter_out_of_pocket_health_spend_pct_anxiety.png",
+    "22_scatter_out_of_pocket_health_spend_pct_depression.png",
+    "22_scatter_out_of_pocket_health_spend_pct_diabetes.png",
+    "22_scatter_physicians_per_1000_pop_anxiety.png",
+    "22_scatter_physicians_per_1000_pop_depression.png",
+    "22_scatter_physicians_per_1000_pop_diabetes.png",
+    "23_income_group_avg_gp_wait_days.png",
+    "23_income_group_medicine_shortage_vulnerability_index.png",
+    "23_income_group_physicians_per_1000_pop.png",
+    "24_medicine_shortage_rank.png",
+    "25_supply_leadtime_scatter.png",
+    "26_medicine_supply_status.png",
+    "27_medicines_by_disease.png",
+    "28_api_source_regions.png",
+    "29_disease_supply_status_heatmap.png",
+    "30_adr_horizon_means.png",
+    "31_adr_by_medicine.png",
+    "32_adr_organ_system.png",
+    "33_adr_severity_counts.png",
+    "34_joined_numeric_correlation.png",
+    "35_joined_top_derived_score.png",
+    "36_quality_audit_by_dimension.png",
+    "37_quality_audit_status.png",
+    "38_quality_summary_notes.png"
+  ],
+  "generated_utc_naive": "Use system execution time only as generation time; source freshness is recorded by each original source."
+}

@@ -1,0 +1,14 @@
+field,category,count
+clinical_intent_category,Core Disease Awareness & Subtypes,26
+clinical_intent_category,"Diagnostics, Biomarkers & Symptoms",6
+clinical_intent_category,Medication & Supply Lookup,5
+clinical_intent_category,Long-Term Complications & Side Effects,5
+clinical_intent_category,Patient Guidelines & Lifestyle Management,5
+clinical_intent_category,Maternal & Gestational Care,3
+detected_language,English / International,37
+detected_language,Spanish / Portuguese,5
+detected_language,Japanese / Chinese (CJK),2
+detected_language,Russian / Cyrillic,2
+detected_language,German / Nordic,2
+detected_language,Arabic,1
+detected_language,Polish,1

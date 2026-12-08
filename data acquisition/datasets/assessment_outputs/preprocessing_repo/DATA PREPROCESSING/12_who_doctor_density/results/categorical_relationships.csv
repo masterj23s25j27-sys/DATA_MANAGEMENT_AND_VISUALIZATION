@@ -1,0 +1,7 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+eta_numeric_by_category,country_group,year,0.260272,3682,category separation of numeric values; descriptive only
+eta_numeric_by_category,country_group,value,0.72966,3682,category separation of numeric values; descriptive only
+eta_numeric_by_category,country_group,value_numeric,0.72966,3682,category separation of numeric values; descriptive only
+eta_numeric_by_category,source_record_date,year,0.085996,3693,category separation of numeric values; descriptive only
+eta_numeric_by_category,source_record_date,value,0.007496,3693,category separation of numeric values; descriptive only
+eta_numeric_by_category,source_record_date,value_numeric,0.007496,3693,category separation of numeric values; descriptive only

@@ -1,0 +1,7 @@
+﻿relationship,distinct_left_keys,matched,unmatched
+Regional names to workforce names,70,70,0
+Regional names to country master,70,70,0
+Country master codes to non-aggregate WDI with values,70,68,2
+Country master codes to WHO density with numeric values,70,67,3
+ADR medicine identifiers to accepted medicine profiles,18,18,0
+Raw query text to classified query text,50,50,0

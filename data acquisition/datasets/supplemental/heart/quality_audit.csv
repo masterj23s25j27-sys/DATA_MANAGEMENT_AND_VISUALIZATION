@@ -1,0 +1,447 @@
+﻿source_row,raw_id,field,rule,original_value,action,related_raw_id,matching_row
+line 165,164,row,identical_typed_record,,excluded,91,line 92
+line 296,295,cholesterol,zero_review,0,normalized to NULL,,
+line 297,296,cholesterol,zero_review,0,normalized to NULL,,
+line 298,297,cholesterol,zero_review,0,normalized to NULL,,
+line 299,298,cholesterol,zero_review,0,normalized to NULL,,
+line 300,299,cholesterol,zero_review,0,normalized to NULL,,
+line 301,300,cholesterol,zero_review,0,normalized to NULL,,
+line 302,301,cholesterol,zero_review,0,normalized to NULL,,
+line 303,302,cholesterol,zero_review,0,normalized to NULL,,
+line 304,303,cholesterol,zero_review,0,normalized to NULL,,
+line 305,304,cholesterol,zero_review,0,normalized to NULL,,
+line 306,305,cholesterol,zero_review,0,normalized to NULL,,
+line 307,306,cholesterol,zero_review,0,normalized to NULL,,
+line 308,307,cholesterol,zero_review,0,normalized to NULL,,
+line 309,308,cholesterol,zero_review,0,normalized to NULL,,
+line 310,309,cholesterol,zero_review,0,normalized to NULL,,
+line 311,310,cholesterol,zero_review,0,normalized to NULL,,
+line 312,311,cholesterol,zero_review,0,normalized to NULL,,
+line 313,312,cholesterol,zero_review,0,normalized to NULL,,
+line 314,313,cholesterol,zero_review,0,normalized to NULL,,
+line 315,314,cholesterol,zero_review,0,normalized to NULL,,
+line 316,315,cholesterol,zero_review,0,normalized to NULL,,
+line 317,316,cholesterol,zero_review,0,normalized to NULL,,
+line 318,317,cholesterol,zero_review,0,normalized to NULL,,
+line 319,318,cholesterol,zero_review,0,normalized to NULL,,
+line 320,319,cholesterol,zero_review,0,normalized to NULL,,
+line 321,320,cholesterol,zero_review,0,normalized to NULL,,
+line 322,321,cholesterol,zero_review,0,normalized to NULL,,
+line 323,322,cholesterol,zero_review,0,normalized to NULL,,
+line 324,323,cholesterol,zero_review,0,normalized to NULL,,
+line 325,324,cholesterol,zero_review,0,normalized to NULL,,
+line 326,325,cholesterol,zero_review,0,normalized to NULL,,
+line 327,326,cholesterol,zero_review,0,normalized to NULL,,
+line 328,327,cholesterol,zero_review,0,normalized to NULL,,
+line 329,328,cholesterol,zero_review,0,normalized to NULL,,
+line 330,329,cholesterol,zero_review,0,normalized to NULL,,
+line 331,330,cholesterol,zero_review,0,normalized to NULL,,
+line 332,331,cholesterol,zero_review,0,normalized to NULL,,
+line 333,332,cholesterol,zero_review,0,normalized to NULL,,
+line 334,333,cholesterol,zero_review,0,normalized to NULL,,
+line 335,334,cholesterol,zero_review,0,normalized to NULL,,
+line 336,335,cholesterol,zero_review,0,normalized to NULL,,
+line 337,336,cholesterol,zero_review,0,normalized to NULL,,
+line 338,337,cholesterol,zero_review,0,normalized to NULL,,
+line 339,338,cholesterol,zero_review,0,normalized to NULL,,
+line 340,339,cholesterol,zero_review,0,normalized to NULL,,
+line 341,340,cholesterol,zero_review,0,normalized to NULL,,
+line 342,341,cholesterol,zero_review,0,normalized to NULL,,
+line 343,342,cholesterol,zero_review,0,normalized to NULL,,
+line 344,343,cholesterol,zero_review,0,normalized to NULL,,
+line 345,344,cholesterol,zero_review,0,normalized to NULL,,
+line 346,345,cholesterol,zero_review,0,normalized to NULL,,
+line 347,346,cholesterol,zero_review,0,normalized to NULL,,
+line 348,347,cholesterol,zero_review,0,normalized to NULL,,
+line 349,348,cholesterol,zero_review,0,normalized to NULL,,
+line 350,349,cholesterol,zero_review,0,normalized to NULL,,
+line 351,350,cholesterol,zero_review,0,normalized to NULL,,
+line 352,351,cholesterol,zero_review,0,normalized to NULL,,
+line 353,352,cholesterol,zero_review,0,normalized to NULL,,
+line 354,353,cholesterol,zero_review,0,normalized to NULL,,
+line 355,354,cholesterol,zero_review,0,normalized to NULL,,
+line 356,355,cholesterol,zero_review,0,normalized to NULL,,
+line 357,356,cholesterol,zero_review,0,normalized to NULL,,
+line 358,357,cholesterol,zero_review,0,normalized to NULL,,
+line 359,358,cholesterol,zero_review,0,normalized to NULL,,
+line 360,359,cholesterol,zero_review,0,normalized to NULL,,
+line 361,360,cholesterol,zero_review,0,normalized to NULL,,
+line 362,361,cholesterol,zero_review,0,normalized to NULL,,
+line 363,362,cholesterol,zero_review,0,normalized to NULL,,
+line 364,363,cholesterol,zero_review,0,normalized to NULL,,
+line 365,364,cholesterol,zero_review,0,normalized to NULL,,
+line 366,365,cholesterol,zero_review,0,normalized to NULL,,
+line 367,366,cholesterol,zero_review,0,normalized to NULL,,
+line 368,367,cholesterol,zero_review,0,normalized to NULL,,
+line 369,368,cholesterol,zero_review,0,normalized to NULL,,
+line 370,369,cholesterol,zero_review,0,normalized to NULL,,
+line 371,370,cholesterol,zero_review,0,normalized to NULL,,
+line 372,371,cholesterol,zero_review,0,normalized to NULL,,
+line 373,372,cholesterol,zero_review,0,normalized to NULL,,
+line 374,373,cholesterol,zero_review,0,normalized to NULL,,
+line 375,374,cholesterol,zero_review,0,normalized to NULL,,
+line 376,375,cholesterol,zero_review,0,normalized to NULL,,
+line 377,376,cholesterol,zero_review,0,normalized to NULL,,
+line 378,377,cholesterol,zero_review,0,normalized to NULL,,
+line 379,378,cholesterol,zero_review,0,normalized to NULL,,
+line 380,379,cholesterol,zero_review,0,normalized to NULL,,
+line 381,380,cholesterol,zero_review,0,normalized to NULL,,
+line 382,381,cholesterol,zero_review,0,normalized to NULL,,
+line 383,382,cholesterol,zero_review,0,normalized to NULL,,
+line 384,383,cholesterol,zero_review,0,normalized to NULL,,
+line 385,384,cholesterol,zero_review,0,normalized to NULL,,
+line 386,385,cholesterol,zero_review,0,normalized to NULL,,
+line 387,386,cholesterol,zero_review,0,normalized to NULL,,
+line 388,387,cholesterol,zero_review,0,normalized to NULL,,
+line 389,388,cholesterol,zero_review,0,normalized to NULL,,
+line 390,389,cholesterol,zero_review,0,normalized to NULL,,
+line 391,390,cholesterol,zero_review,0,normalized to NULL,,
+line 392,391,cholesterol,zero_review,0,normalized to NULL,,
+line 393,392,cholesterol,zero_review,0,normalized to NULL,,
+line 394,393,cholesterol,zero_review,0,normalized to NULL,,
+line 395,394,cholesterol,zero_review,0,normalized to NULL,,
+line 396,395,cholesterol,zero_review,0,normalized to NULL,,
+line 397,396,cholesterol,zero_review,0,normalized to NULL,,
+line 398,397,cholesterol,zero_review,0,normalized to NULL,,
+line 399,398,cholesterol,zero_review,0,normalized to NULL,,
+line 400,399,cholesterol,zero_review,0,normalized to NULL,,
+line 401,400,cholesterol,zero_review,0,normalized to NULL,,
+line 402,401,cholesterol,zero_review,0,normalized to NULL,,
+line 403,402,cholesterol,zero_review,0,normalized to NULL,,
+line 404,403,cholesterol,zero_review,0,normalized to NULL,,
+line 405,404,cholesterol,zero_review,0,normalized to NULL,,
+line 406,405,cholesterol,zero_review,0,normalized to NULL,,
+line 407,406,cholesterol,zero_review,0,normalized to NULL,,
+line 408,407,cholesterol,zero_review,0,normalized to NULL,,
+line 409,408,cholesterol,zero_review,0,normalized to NULL,,
+line 410,409,cholesterol,zero_review,0,normalized to NULL,,
+line 411,410,cholesterol,zero_review,0,normalized to NULL,,
+line 412,411,cholesterol,zero_review,0,normalized to NULL,,
+line 413,412,cholesterol,zero_review,0,normalized to NULL,,
+line 414,413,cholesterol,zero_review,0,normalized to NULL,,
+line 415,414,cholesterol,zero_review,0,normalized to NULL,,
+line 416,415,cholesterol,zero_review,0,normalized to NULL,,
+line 417,416,cholesterol,zero_review,0,normalized to NULL,,
+line 418,417,cholesterol,zero_review,0,normalized to NULL,,
+line 424,423,cholesterol,zero_review,0,normalized to NULL,,
+line 426,425,cholesterol,zero_review,0,normalized to NULL,,
+line 427,426,cholesterol,zero_review,0,normalized to NULL,,
+line 430,429,cholesterol,zero_review,0,normalized to NULL,,
+line 431,430,cholesterol,zero_review,0,normalized to NULL,,
+line 432,431,cholesterol,zero_review,0,normalized to NULL,,
+line 433,432,cholesterol,zero_review,0,normalized to NULL,,
+line 437,436,cholesterol,zero_review,0,normalized to NULL,,
+line 438,437,cholesterol,zero_review,0,normalized to NULL,,
+line 439,438,cholesterol,zero_review,0,normalized to NULL,,
+line 440,439,cholesterol,zero_review,0,normalized to NULL,,
+line 441,440,cholesterol,zero_review,0,normalized to NULL,,
+line 442,441,cholesterol,zero_review,0,normalized to NULL,,
+line 443,442,cholesterol,zero_review,0,normalized to NULL,,
+line 444,443,cholesterol,zero_review,0,normalized to NULL,,
+line 445,444,cholesterol,zero_review,0,normalized to NULL,,
+line 449,448,cholesterol,zero_review,0,normalized to NULL,,
+line 452,451,cholesterol,zero_review,0,normalized to NULL,,
+line 452,451,resting bp s,zero_review,0,normalized to NULL,,
+line 453,452,cholesterol,zero_review,0,normalized to NULL,,
+line 454,453,cholesterol,zero_review,0,normalized to NULL,,
+line 456,455,cholesterol,zero_review,0,normalized to NULL,,
+line 458,457,cholesterol,zero_review,0,normalized to NULL,,
+line 459,458,cholesterol,zero_review,0,normalized to NULL,,
+line 460,459,cholesterol,zero_review,0,normalized to NULL,,
+line 461,460,cholesterol,zero_review,0,normalized to NULL,,
+line 462,461,cholesterol,zero_review,0,normalized to NULL,,
+line 464,463,cholesterol,zero_review,0,normalized to NULL,,
+line 466,465,cholesterol,zero_review,0,normalized to NULL,,
+line 467,466,cholesterol,zero_review,0,normalized to NULL,,
+line 469,468,cholesterol,zero_review,0,normalized to NULL,,
+line 470,469,cholesterol,zero_review,0,normalized to NULL,,
+line 473,472,cholesterol,zero_review,0,normalized to NULL,,
+line 474,473,cholesterol,zero_review,0,normalized to NULL,,
+line 475,474,cholesterol,zero_review,0,normalized to NULL,,
+line 477,476,cholesterol,zero_review,0,normalized to NULL,,
+line 478,477,cholesterol,zero_review,0,normalized to NULL,,
+line 480,479,cholesterol,zero_review,0,normalized to NULL,,
+line 482,481,cholesterol,zero_review,0,normalized to NULL,,
+line 483,482,cholesterol,zero_review,0,normalized to NULL,,
+line 484,483,cholesterol,zero_review,0,normalized to NULL,,
+line 486,485,cholesterol,zero_review,0,normalized to NULL,,
+line 487,486,cholesterol,zero_review,0,normalized to NULL,,
+line 495,494,cholesterol,zero_review,0,normalized to NULL,,
+line 511,510,cholesterol,zero_review,0,normalized to NULL,,
+line 517,516,cholesterol,zero_review,0,normalized to NULL,,
+line 518,517,cholesterol,zero_review,0,normalized to NULL,,
+line 519,518,ST slope,zero_review,0,normalized to NULL,,
+line 521,520,cholesterol,zero_review,0,normalized to NULL,,
+line 538,537,cholesterol,zero_review,0,normalized to NULL,,
+line 539,538,cholesterol,zero_review,0,normalized to NULL,,
+line 606,605,row,identical_typed_record,,excluded,557,line 558
+line 889,888,row,identical_typed_record,,excluded,682,line 683
+line 890,889,row,identical_typed_record,,excluded,887,line 888
+line 891,890,row,identical_typed_record,,excluded,638,line 639
+line 892,891,row,identical_typed_record,,excluded,827,line 828
+line 893,892,row,identical_typed_record,,excluded,833,line 834
+line 894,893,row,identical_typed_record,,excluded,697,line 698
+line 895,894,row,identical_typed_record,,excluded,861,line 862
+line 896,895,row,identical_typed_record,,excluded,689,line 690
+line 897,896,row,identical_typed_record,,excluded,722,line 723
+line 898,897,row,identical_typed_record,,excluded,635,line 636
+line 899,898,row,identical_typed_record,,excluded,886,line 887
+line 900,899,row,identical_typed_record,,excluded,885,line 886
+line 901,900,row,identical_typed_record,,excluded,624,line 625
+line 902,901,row,identical_typed_record,,excluded,884,line 885
+line 903,902,row,identical_typed_record,,excluded,883,line 884
+line 904,903,row,identical_typed_record,,excluded,840,line 841
+line 905,904,row,identical_typed_record,,excluded,882,line 883
+line 906,905,row,identical_typed_record,,excluded,808,line 809
+line 907,906,row,identical_typed_record,,excluded,643,line 644
+line 908,907,row,identical_typed_record,,excluded,881,line 882
+line 909,908,row,identical_typed_record,,excluded,636,line 637
+line 910,909,row,identical_typed_record,,excluded,846,line 847
+line 911,910,row,identical_typed_record,,excluded,880,line 881
+line 912,911,row,identical_typed_record,,excluded,766,line 767
+line 913,912,row,identical_typed_record,,excluded,879,line 880
+line 914,913,row,identical_typed_record,,excluded,769,line 770
+line 915,914,row,identical_typed_record,,excluded,878,line 879
+line 916,915,row,identical_typed_record,,excluded,736,line 737
+line 917,916,row,identical_typed_record,,excluded,877,line 878
+line 918,917,row,identical_typed_record,,excluded,765,line 766
+line 919,918,row,identical_typed_record,,excluded,816,line 817
+line 920,919,row,identical_typed_record,,excluded,747,line 748
+line 921,920,row,identical_typed_record,,excluded,876,line 877
+line 922,921,row,identical_typed_record,,excluded,628,line 629
+line 923,922,row,identical_typed_record,,excluded,660,line 661
+line 924,923,row,identical_typed_record,,excluded,750,line 751
+line 925,924,row,identical_typed_record,,excluded,855,line 856
+line 926,925,row,identical_typed_record,,excluded,683,line 684
+line 927,926,row,identical_typed_record,,excluded,875,line 876
+line 928,927,row,identical_typed_record,,excluded,874,line 875
+line 929,928,row,identical_typed_record,,excluded,667,line 668
+line 930,929,row,identical_typed_record,,excluded,637,line 638
+line 931,930,row,identical_typed_record,,excluded,873,line 874
+line 932,931,row,identical_typed_record,,excluded,872,line 873
+line 933,932,row,identical_typed_record,,excluded,709,line 710
+line 934,933,row,identical_typed_record,,excluded,646,line 647
+line 935,934,row,identical_typed_record,,excluded,871,line 872
+line 936,935,row,identical_typed_record,,excluded,707,line 708
+line 937,936,row,identical_typed_record,,excluded,670,line 671
+line 938,937,row,identical_typed_record,,excluded,785,line 786
+line 939,938,row,identical_typed_record,,excluded,673,line 674
+line 940,939,row,identical_typed_record,,excluded,623,line 624
+line 941,940,row,identical_typed_record,,excluded,870,line 871
+line 942,941,row,identical_typed_record,,excluded,869,line 870
+line 943,942,row,identical_typed_record,,excluded,863,line 864
+line 944,943,row,identical_typed_record,,excluded,710,line 711
+line 945,944,row,identical_typed_record,,excluded,760,line 761
+line 946,945,row,identical_typed_record,,excluded,800,line 801
+line 947,946,row,identical_typed_record,,excluded,742,line 743
+line 948,947,row,identical_typed_record,,excluded,761,line 762
+line 949,948,row,identical_typed_record,,excluded,679,line 680
+line 950,949,row,identical_typed_record,,excluded,753,line 754
+line 951,950,row,identical_typed_record,,excluded,831,line 832
+line 952,951,row,identical_typed_record,,excluded,731,line 732
+line 953,952,row,identical_typed_record,,excluded,868,line 869
+line 954,953,row,identical_typed_record,,excluded,867,line 868
+line 955,954,row,identical_typed_record,,excluded,866,line 867
+line 956,955,row,identical_typed_record,,excluded,752,line 753
+line 957,956,row,identical_typed_record,,excluded,651,line 652
+line 958,957,row,identical_typed_record,,excluded,795,line 796
+line 959,958,row,identical_typed_record,,excluded,865,line 866
+line 960,959,row,identical_typed_record,,excluded,796,line 797
+line 961,960,row,identical_typed_record,,excluded,744,line 745
+line 962,961,row,identical_typed_record,,excluded,864,line 865
+line 963,962,row,identical_typed_record,,excluded,665,line 666
+line 964,963,row,identical_typed_record,,excluded,741,line 742
+line 965,964,row,identical_typed_record,,excluded,820,line 821
+line 966,965,row,identical_typed_record,,excluded,862,line 863
+line 967,966,row,identical_typed_record,,excluded,639,line 640
+line 968,967,row,identical_typed_record,,excluded,700,line 701
+line 969,968,row,identical_typed_record,,excluded,694,line 695
+line 970,969,row,identical_typed_record,,excluded,860,line 861
+line 971,970,row,identical_typed_record,,excluded,859,line 860
+line 972,971,row,identical_typed_record,,excluded,858,line 859
+line 973,972,row,identical_typed_record,,excluded,857,line 858
+line 974,973,row,identical_typed_record,,excluded,630,line 631
+line 975,974,row,identical_typed_record,,excluded,856,line 857
+line 977,976,row,identical_typed_record,,excluded,854,line 855
+line 978,977,row,identical_typed_record,,excluded,772,line 773
+line 979,978,row,identical_typed_record,,excluded,714,line 715
+line 980,979,row,identical_typed_record,,excluded,853,line 854
+line 981,980,row,identical_typed_record,,excluded,852,line 853
+line 982,981,row,identical_typed_record,,excluded,718,line 719
+line 983,982,row,identical_typed_record,,excluded,834,line 835
+line 984,983,row,identical_typed_record,,excluded,851,line 852
+line 985,984,row,identical_typed_record,,excluded,625,line 626
+line 986,985,row,identical_typed_record,,excluded,725,line 726
+line 987,986,row,identical_typed_record,,excluded,746,line 747
+line 988,987,row,identical_typed_record,,excluded,657,line 658
+line 989,988,row,identical_typed_record,,excluded,850,line 851
+line 990,989,row,identical_typed_record,,excluded,792,line 793
+line 991,990,row,identical_typed_record,,excluded,632,line 633
+line 992,991,row,identical_typed_record,,excluded,647,line 648
+line 993,992,row,identical_typed_record,,excluded,738,line 739
+line 994,993,row,identical_typed_record,,excluded,810,line 811
+line 995,994,row,identical_typed_record,,excluded,726,line 727
+line 996,995,row,identical_typed_record,,excluded,648,line 649
+line 997,996,row,identical_typed_record,,excluded,688,line 689
+line 998,997,row,identical_typed_record,,excluded,849,line 850
+line 999,998,row,identical_typed_record,,excluded,848,line 849
+line 1000,999,row,identical_typed_record,,excluded,755,line 756
+line 1001,1000,row,identical_typed_record,,excluded,847,line 848
+line 1002,1001,row,identical_typed_record,,excluded,845,line 846
+line 1003,1002,row,identical_typed_record,,excluded,844,line 845
+line 1004,1003,row,identical_typed_record,,excluded,843,line 844
+line 1005,1004,row,identical_typed_record,,excluded,663,line 664
+line 1006,1005,row,identical_typed_record,,excluded,842,line 843
+line 1007,1006,row,identical_typed_record,,excluded,841,line 842
+line 1008,1007,row,identical_typed_record,,excluded,839,line 840
+line 1009,1008,row,identical_typed_record,,excluded,653,line 654
+line 1010,1009,row,identical_typed_record,,excluded,627,line 628
+line 1011,1010,row,identical_typed_record,,excluded,724,line 725
+line 1012,1011,row,identical_typed_record,,excluded,774,line 775
+line 1013,1012,row,identical_typed_record,,excluded,787,line 788
+line 1014,1013,row,identical_typed_record,,excluded,672,line 673
+line 1015,1014,row,identical_typed_record,,excluded,735,line 736
+line 1016,1015,row,identical_typed_record,,excluded,838,line 839
+line 1017,1016,row,identical_typed_record,,excluded,837,line 838
+line 1018,1017,row,identical_typed_record,,excluded,659,line 660
+line 1019,1018,row,identical_typed_record,,excluded,836,line 837
+line 1020,1019,row,identical_typed_record,,excluded,835,line 836
+line 1021,1020,row,identical_typed_record,,excluded,832,line 833
+line 1022,1021,row,identical_typed_record,,excluded,684,line 685
+line 1023,1022,row,identical_typed_record,,excluded,830,line 831
+line 1024,1023,row,identical_typed_record,,excluded,813,line 814
+line 1025,1024,row,identical_typed_record,,excluded,809,line 810
+line 1026,1025,row,identical_typed_record,,excluded,677,line 678
+line 1027,1026,row,identical_typed_record,,excluded,699,line 700
+line 1028,1027,row,identical_typed_record,,excluded,829,line 830
+line 1029,1028,row,identical_typed_record,,excluded,708,line 709
+line 1030,1029,row,identical_typed_record,,excluded,828,line 829
+line 1031,1030,row,identical_typed_record,,excluded,669,line 670
+line 1032,1031,row,identical_typed_record,,excluded,826,line 827
+line 1033,1032,row,identical_typed_record,,excluded,825,line 826
+line 1034,1033,row,identical_typed_record,,excluded,687,line 688
+line 1035,1034,row,identical_typed_record,,excluded,721,line 722
+line 1036,1035,row,identical_typed_record,,excluded,768,line 769
+line 1037,1036,row,identical_typed_record,,excluded,775,line 776
+line 1038,1037,row,identical_typed_record,,excluded,824,line 825
+line 1039,1038,row,identical_typed_record,,excluded,823,line 824
+line 1040,1039,row,identical_typed_record,,excluded,801,line 802
+line 1041,1040,row,identical_typed_record,,excluded,619,line 620
+line 1042,1041,row,identical_typed_record,,excluded,822,line 823
+line 1043,1042,row,identical_typed_record,,excluded,751,line 752
+line 1044,1043,row,identical_typed_record,,excluded,618,line 619
+line 1045,1044,row,identical_typed_record,,excluded,821,line 822
+line 1046,1045,row,identical_typed_record,,excluded,819,line 820
+line 1047,1046,row,identical_typed_record,,excluded,626,line 627
+line 1048,1047,row,identical_typed_record,,excluded,818,line 819
+line 1049,1048,row,identical_typed_record,,excluded,661,line 662
+line 1050,1049,row,identical_typed_record,,excluded,817,line 818
+line 1051,1050,row,identical_typed_record,,excluded,815,line 816
+line 1052,1051,row,identical_typed_record,,excluded,814,line 815
+line 1053,1052,row,identical_typed_record,,excluded,812,line 813
+line 1054,1053,row,identical_typed_record,,excluded,757,line 758
+line 1056,1055,row,identical_typed_record,,excluded,642,line 643
+line 1057,1056,row,identical_typed_record,,excluded,811,line 812
+line 1058,1057,row,identical_typed_record,,excluded,727,line 728
+line 1059,1058,row,identical_typed_record,,excluded,807,line 808
+line 1060,1059,row,identical_typed_record,,excluded,629,line 630
+line 1061,1060,row,identical_typed_record,,excluded,676,line 677
+line 1062,1061,row,identical_typed_record,,excluded,806,line 807
+line 1063,1062,row,identical_typed_record,,excluded,758,line 759
+line 1064,1063,row,identical_typed_record,,excluded,740,line 741
+line 1065,1064,row,identical_typed_record,,excluded,805,line 806
+line 1066,1065,row,identical_typed_record,,excluded,804,line 805
+line 1067,1066,row,identical_typed_record,,excluded,803,line 804
+line 1068,1067,row,identical_typed_record,,excluded,802,line 803
+line 1069,1068,row,identical_typed_record,,excluded,723,line 724
+line 1070,1069,row,identical_typed_record,,excluded,799,line 800
+line 1071,1070,row,identical_typed_record,,excluded,703,line 704
+line 1072,1071,row,identical_typed_record,,excluded,705,line 706
+line 1073,1072,row,identical_typed_record,,excluded,730,line 731
+line 1074,1073,row,identical_typed_record,,excluded,671,line 672
+line 1075,1074,row,identical_typed_record,,excluded,798,line 799
+line 1076,1075,row,identical_typed_record,,excluded,666,line 667
+line 1077,1076,row,identical_typed_record,,excluded,762,line 763
+line 1078,1077,row,identical_typed_record,,excluded,789,line 790
+line 1079,1078,row,identical_typed_record,,excluded,797,line 798
+line 1080,1079,row,identical_typed_record,,excluded,794,line 795
+line 1082,1081,row,identical_typed_record,,excluded,793,line 794
+line 1083,1082,row,identical_typed_record,,excluded,791,line 792
+line 1084,1083,row,identical_typed_record,,excluded,790,line 791
+line 1085,1084,row,identical_typed_record,,excluded,788,line 789
+line 1086,1085,row,identical_typed_record,,excluded,786,line 787
+line 1087,1086,row,identical_typed_record,,excluded,717,line 718
+line 1088,1087,row,identical_typed_record,,excluded,655,line 656
+line 1089,1088,row,identical_typed_record,,excluded,784,line 785
+line 1090,1089,row,identical_typed_record,,excluded,783,line 784
+line 1091,1090,row,identical_typed_record,,excluded,678,line 679
+line 1092,1091,row,identical_typed_record,,excluded,716,line 717
+line 1093,1092,row,identical_typed_record,,excluded,782,line 783
+line 1094,1093,row,identical_typed_record,,excluded,693,line 694
+line 1095,1094,row,identical_typed_record,,excluded,781,line 782
+line 1096,1095,row,identical_typed_record,,excluded,652,line 653
+line 1097,1096,row,identical_typed_record,,excluded,780,line 781
+line 1098,1097,row,identical_typed_record,,excluded,779,line 780
+line 1099,1098,row,identical_typed_record,,excluded,650,line 651
+line 1100,1099,row,identical_typed_record,,excluded,778,line 779
+line 1101,1100,row,identical_typed_record,,excluded,701,line 702
+line 1102,1101,row,identical_typed_record,,excluded,777,line 778
+line 1103,1102,row,identical_typed_record,,excluded,764,line 765
+line 1104,1103,row,identical_typed_record,,excluded,776,line 777
+line 1105,1104,row,identical_typed_record,,excluded,773,line 774
+line 1106,1105,row,identical_typed_record,,excluded,644,line 645
+line 1107,1106,row,identical_typed_record,,excluded,771,line 772
+line 1108,1107,row,identical_typed_record,,excluded,759,line 760
+line 1109,1108,row,identical_typed_record,,excluded,767,line 768
+line 1110,1109,row,identical_typed_record,,excluded,770,line 771
+line 1111,1110,row,identical_typed_record,,excluded,695,line 696
+line 1112,1111,row,identical_typed_record,,excluded,763,line 764
+line 1113,1112,row,identical_typed_record,,excluded,748,line 749
+line 1114,1113,row,identical_typed_record,,excluded,756,line 757
+line 1115,1114,row,identical_typed_record,,excluded,641,line 642
+line 1116,1115,row,identical_typed_record,,excluded,754,line 755
+line 1117,1116,row,identical_typed_record,,excluded,711,line 712
+line 1118,1117,row,identical_typed_record,,excluded,749,line 750
+line 1119,1118,row,identical_typed_record,,excluded,745,line 746
+line 1120,1119,row,identical_typed_record,,excluded,728,line 729
+line 1121,1120,row,identical_typed_record,,excluded,664,line 665
+line 1122,1121,row,identical_typed_record,,excluded,622,line 623
+line 1123,1122,row,identical_typed_record,,excluded,743,line 744
+line 1124,1123,row,identical_typed_record,,excluded,739,line 740
+line 1125,1124,row,identical_typed_record,,excluded,737,line 738
+line 1126,1125,row,identical_typed_record,,excluded,734,line 735
+line 1127,1126,row,identical_typed_record,,excluded,733,line 734
+line 1128,1127,row,identical_typed_record,,excluded,732,line 733
+line 1129,1128,row,identical_typed_record,,excluded,729,line 730
+line 1130,1129,row,identical_typed_record,,excluded,706,line 707
+line 1131,1130,row,identical_typed_record,,excluded,720,line 721
+line 1132,1131,row,identical_typed_record,,excluded,631,line 632
+line 1133,1132,row,identical_typed_record,,excluded,675,line 676
+line 1134,1133,row,identical_typed_record,,excluded,719,line 720
+line 1135,1134,row,identical_typed_record,,excluded,715,line 716
+line 1136,1135,row,identical_typed_record,,excluded,713,line 714
+line 1137,1136,row,identical_typed_record,,excluded,712,line 713
+line 1138,1137,row,identical_typed_record,,excluded,704,line 705
+line 1139,1138,row,identical_typed_record,,excluded,702,line 703
+line 1140,1139,row,identical_typed_record,,excluded,698,line 699
+line 1141,1140,row,identical_typed_record,,excluded,621,line 622
+line 1142,1141,row,identical_typed_record,,excluded,645,line 646
+line 1143,1142,row,identical_typed_record,,excluded,640,line 641
+line 1144,1143,row,identical_typed_record,,excluded,696,line 697
+line 1145,1144,row,identical_typed_record,,excluded,692,line 693
+line 1146,1145,row,identical_typed_record,,excluded,691,line 692
+line 1147,1146,row,identical_typed_record,,excluded,690,line 691
+line 1148,1147,row,identical_typed_record,,excluded,620,line 621
+line 1149,1148,row,identical_typed_record,,excluded,686,line 687
+line 1150,1149,row,identical_typed_record,,excluded,685,line 686
+line 1151,1150,row,identical_typed_record,,excluded,681,line 682
+line 1152,1151,row,identical_typed_record,,excluded,680,line 681
+line 1153,1152,row,identical_typed_record,,excluded,674,line 675
+line 1154,1153,row,identical_typed_record,,excluded,668,line 669
+line 1156,1155,row,identical_typed_record,,excluded,662,line 663
+line 1157,1156,row,identical_typed_record,,excluded,658,line 659
+line 1158,1157,row,identical_typed_record,,excluded,656,line 657
+line 1159,1158,row,identical_typed_record,,excluded,654,line 655
+line 1160,1159,row,identical_typed_record,,excluded,649,line 650
+line 1161,1160,row,identical_typed_record,,excluded,634,line 635
+line 1162,1161,row,identical_typed_record,,excluded,633,line 634

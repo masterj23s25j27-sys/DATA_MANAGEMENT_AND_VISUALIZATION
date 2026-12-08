@@ -1,0 +1,9 @@
+relationship,left_rows,right_rows,matched_left_rows,unmatched_left_rows,join_key,limitation
+Regional search mix to workforce profiles,70,70,70,0,Region = Region,Country name join; reference values may differ in year/definition. Search shares are compositional.
+Regional search mix to project master,70,70,70,0,Region = Region,Derived table should reconcile to its source; it is not an independent validation set.
+Project master to latest non-aggregate WDI diabetes prevalence,70,209,68,2,ISO_Code = World Bank ISO3,Latest non-missing estimate year differs by country; ages 20–79; prevalence is not a Trends search share.
+Project master to latest WHO physician-density observation,70,205,67,3,ISO_Code = WHO SpatialDim,Latest report year varies; coverage and definitions differ from curated workforce file.
+Medicine profiles to long-term safety profiles,18,20,18,0,medicine_id = medicine_id,Curated profiles; a key match is not validation of the safety estimate or supply record.
+Raw related searches to categorized searches,50,50,50,0,query = query,Heuristic classifications; normalize text before analysis.
+Kaggle hospital encounters to country-level tables,101766,70,0,101766,No valid geographic/record key,Do not join historical encounter rows to ecological country aggregates.
+England monthly trends to worldwide daily trends,61,90,0,61,No direct frequency-aligned join,"Different geography, frequency, windows and normalization; analyze separately."

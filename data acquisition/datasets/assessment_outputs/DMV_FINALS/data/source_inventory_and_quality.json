@@ -1,0 +1,194 @@
+{
+  "purpose": "Source-preserving union. Records have different grains and are not all directly joinable.",
+  "sources": [
+    {
+      "table_name": "trends_region",
+      "source_file": "by_region_Worldwide_20260814-1725_20261114-1725.csv",
+      "rows": 70,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "trends_queries",
+      "source_file": "searched_with_top-searches_queries_Worldwide_20260814-1725_20261114-1725.csv",
+      "rows": 50,
+      "columns": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "trends_england_monthly",
+      "source_file": "time_series_GB-ENG_20211114-1716_20261114-1716.csv",
+      "rows": 61,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "trends_worldwide_daily",
+      "source_file": "time_series_Worldwide_20260814-1725_20261114-1725.csv",
+      "rows": 90,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "medicines_supply",
+      "source_file": "data\\medicines_and_supply_chain.csv",
+      "rows": 18,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "pharmacovigilance_profiles",
+      "source_file": "data\\long_term_side_effects_pharmacovigilance.csv",
+      "rows": 20,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "workforce_capacity",
+      "source_file": "data\\doctors_workforce_and_clinical_burden.csv",
+      "rows": 70,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "joined_country_master",
+      "source_file": "data\\master_country_disease_doctor_supply_joined.csv",
+      "rows": 70,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "classified_queries",
+      "source_file": "data\\cleaned_top_searches_categorised.csv",
+      "rows": 50,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "table_name": "data_quality_audit",
+      "source_file": "data\\data_quality_audit_log.csv",
+      "rows": 6,
+      "columns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "unified_rows": 505,
+  "caveats": [
+    "Google Trends values are relative search-interest indices, not prevalence or demand.",
+    "Country topic shares are compositional.",
+    "Supply, workforce and ADR references require provenance verification.",
+    "Original project inputs include malformed CSV prose fields; inspect source values before operational use."
+  ]
+}

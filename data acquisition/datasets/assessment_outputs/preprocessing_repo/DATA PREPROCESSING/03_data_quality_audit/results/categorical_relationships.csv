@@ -1,0 +1,22 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+eta_numeric_by_category,dataset_name,metric_score_pct,1,6,category separation of numeric values; descriptive only
+eta_numeric_by_category,quality_dimension,metric_score_pct,1,6,category separation of numeric values; descriptive only
+eta_numeric_by_category,severity_level,metric_score_pct,0.779137,6,category separation of numeric values; descriptive only
+eta_numeric_by_category,issue_detected_and_evidence,metric_score_pct,1,6,category separation of numeric values; descriptive only
+eta_numeric_by_category,technical_or_analytical_remediation,metric_score_pct,1,6,category separation of numeric values; descriptive only
+eta_numeric_by_category,ethical_and_ai_governance_implication,metric_score_pct,1,6,category separation of numeric values; descriptive only
+cramers_v_categorical,dataset_name,quality_dimension,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,dataset_name,severity_level,0.833333,6,categorical association; descriptive only
+cramers_v_categorical,dataset_name,issue_detected_and_evidence,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,dataset_name,technical_or_analytical_remediation,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,dataset_name,ethical_and_ai_governance_implication,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,quality_dimension,severity_level,0.833333,6,categorical association; descriptive only
+cramers_v_categorical,quality_dimension,issue_detected_and_evidence,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,quality_dimension,technical_or_analytical_remediation,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,quality_dimension,ethical_and_ai_governance_implication,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,severity_level,issue_detected_and_evidence,0.833333,6,categorical association; descriptive only
+cramers_v_categorical,severity_level,technical_or_analytical_remediation,0.833333,6,categorical association; descriptive only
+cramers_v_categorical,severity_level,ethical_and_ai_governance_implication,0.833333,6,categorical association; descriptive only
+cramers_v_categorical,issue_detected_and_evidence,technical_or_analytical_remediation,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,issue_detected_and_evidence,ethical_and_ai_governance_implication,0.912871,6,categorical association; descriptive only
+cramers_v_categorical,technical_or_analytical_remediation,ethical_and_ai_governance_implication,0.912871,6,categorical association; descriptive only

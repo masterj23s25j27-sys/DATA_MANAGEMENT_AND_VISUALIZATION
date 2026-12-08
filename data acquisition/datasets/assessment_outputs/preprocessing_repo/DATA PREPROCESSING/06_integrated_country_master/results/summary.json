@@ -1,0 +1,222 @@
+{
+  "dataset": "Integrated country master table",
+  "source_file": "project_datasets/master_country_disease_doctor_supply_joined.csv",
+  "rows": 70,
+  "columns": 25,
+  "duplicates": 0,
+  "malformed_row_widths": 0,
+  "numeric_fields": [
+    "Diabetes",
+    "Anxiety",
+    "Depression",
+    "Hypertension",
+    "Asthma",
+    "COPD",
+    "Obesity",
+    "CAD",
+    "Metabolic_Cluster_Share",
+    "Mental_Health_Cluster_Share",
+    "Respiratory_Cluster_Share",
+    "Physicians_Per_1000_Pop",
+    "Nurses_Per_1000_Pop",
+    "Pharmacists_Per_10000_Pop",
+    "Endocrinologists_Per_100k",
+    "Psychiatrists_Per_100k",
+    "Avg_GP_Wait_Days",
+    "Medicine_Shortage_Vulnerability_Index",
+    "Out_Of_Pocket_Health_Spend_Pct",
+    "Composite_Supply_Clinician_Risk_Score"
+  ],
+  "eligible_low_cardinality_fields": [
+    "Income_Group",
+    "EHR_Pharmacovigilance_Maturity"
+  ],
+  "pearson_pair_count": 190,
+  "top_numeric_relationships": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Mental_Health_Cluster_Share",
+      "strength": 0.938898,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Metabolic_Cluster_Share",
+      "field_2": "Mental_Health_Cluster_Share",
+      "strength": -0.916198,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Endocrinologists_Per_100k",
+      "field_2": "Composite_Supply_Clinician_Risk_Score",
+      "strength": -0.907701,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Medicine_Shortage_Vulnerability_Index",
+      "field_2": "Composite_Supply_Clinician_Risk_Score",
+      "strength": 0.90631,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Endocrinologists_Per_100k",
+      "strength": 0.904064,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Composite_Supply_Clinician_Risk_Score",
+      "strength": -0.881735,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Metabolic_Cluster_Share",
+      "strength": -0.857449,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Nurses_Per_1000_Pop",
+      "field_2": "Psychiatrists_Per_100k",
+      "strength": 0.840827,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Asthma",
+      "field_2": "Respiratory_Cluster_Share",
+      "strength": 0.80594,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Avg_GP_Wait_Days",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": 0.802113,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    }
+  ],
+  "limitations": "Derived country table combining search mix and workforce references; the composite score is judgment-weighted.",
+  "relationship_count": 231,
+  "relationship_counts": {
+    "pearson_numeric": 190,
+    "eta_numeric_by_category": 40,
+    "cramers_v_categorical": 1
+  },
+  "top_associations": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Mental_Health_Cluster_Share",
+      "strength": 0.938898,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Metabolic_Cluster_Share",
+      "field_2": "Mental_Health_Cluster_Share",
+      "strength": -0.916198,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Endocrinologists_Per_100k",
+      "field_2": "Composite_Supply_Clinician_Risk_Score",
+      "strength": -0.907701,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Medicine_Shortage_Vulnerability_Index",
+      "field_2": "Composite_Supply_Clinician_Risk_Score",
+      "strength": 0.90631,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Endocrinologists_Per_100k",
+      "strength": 0.904064,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "EHR_Pharmacovigilance_Maturity",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": 0.898938,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "Income_Group",
+      "field_2": "Composite_Supply_Clinician_Risk_Score",
+      "strength": 0.888915,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "Income_Group",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": 0.884354,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Composite_Supply_Clinician_Risk_Score",
+      "strength": -0.881735,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Metabolic_Cluster_Share",
+      "strength": -0.857449,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Nurses_Per_1000_Pop",
+      "field_2": "Psychiatrists_Per_100k",
+      "strength": 0.840827,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "EHR_Pharmacovigilance_Maturity",
+      "field_2": "Composite_Supply_Clinician_Risk_Score",
+      "strength": 0.838197,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    }
+  ]
+}

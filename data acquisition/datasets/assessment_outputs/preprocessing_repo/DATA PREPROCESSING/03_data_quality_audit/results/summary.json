@@ -1,0 +1,126 @@
+{
+  "dataset": "Data-quality audit log",
+  "source_file": "project_datasets/data_quality_audit_log.csv",
+  "rows": 6,
+  "columns": 8,
+  "duplicates": 0,
+  "malformed_row_widths": 3,
+  "numeric_fields": [
+    "metric_score_pct"
+  ],
+  "eligible_low_cardinality_fields": [
+    "dataset_name",
+    "quality_dimension",
+    "severity_level",
+    "issue_detected_and_evidence",
+    "technical_or_analytical_remediation",
+    "ethical_and_ai_governance_implication"
+  ],
+  "pearson_pair_count": 0,
+  "top_numeric_relationships": [],
+  "limitations": "Quality dimensions, severity, scores, evidence and proposed remediation/governance notes.",
+  "relationship_count": 21,
+  "relationship_counts": {
+    "pearson_numeric": 0,
+    "eta_numeric_by_category": 6,
+    "cramers_v_categorical": 15
+  },
+  "top_associations": [
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "dataset_name",
+      "field_2": "metric_score_pct",
+      "strength": 1,
+      "sample_n": 6,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "quality_dimension",
+      "field_2": "metric_score_pct",
+      "strength": 1,
+      "sample_n": 6,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "issue_detected_and_evidence",
+      "field_2": "metric_score_pct",
+      "strength": 1,
+      "sample_n": 6,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "technical_or_analytical_remediation",
+      "field_2": "metric_score_pct",
+      "strength": 1,
+      "sample_n": 6,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "ethical_and_ai_governance_implication",
+      "field_2": "metric_score_pct",
+      "strength": 1,
+      "sample_n": 6,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "dataset_name",
+      "field_2": "quality_dimension",
+      "strength": 0.912871,
+      "sample_n": 6,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "dataset_name",
+      "field_2": "issue_detected_and_evidence",
+      "strength": 0.912871,
+      "sample_n": 6,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "dataset_name",
+      "field_2": "technical_or_analytical_remediation",
+      "strength": 0.912871,
+      "sample_n": 6,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "dataset_name",
+      "field_2": "ethical_and_ai_governance_implication",
+      "strength": 0.912871,
+      "sample_n": 6,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "quality_dimension",
+      "field_2": "issue_detected_and_evidence",
+      "strength": 0.912871,
+      "sample_n": 6,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "quality_dimension",
+      "field_2": "technical_or_analytical_remediation",
+      "strength": 0.912871,
+      "sample_n": 6,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "quality_dimension",
+      "field_2": "ethical_and_ai_governance_implication",
+      "strength": 0.912871,
+      "sample_n": 6,
+      "interpretation": "categorical association; descriptive only"
+    }
+  ]
+}

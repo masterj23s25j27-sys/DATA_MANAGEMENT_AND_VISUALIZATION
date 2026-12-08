@@ -1,0 +1,33 @@
+{
+  "dataset": "Raw related-search queries",
+  "source_file": "project_datasets/searched_with_top-searches_queries_Worldwide_20260814-1725_20261114-1725.csv",
+  "rows": 50,
+  "columns": 3,
+  "duplicates": 0,
+  "malformed_row_widths": 0,
+  "numeric_fields": [
+    "search interest"
+  ],
+  "eligible_low_cardinality_fields": [
+    "increase percent"
+  ],
+  "pearson_pair_count": 0,
+  "top_numeric_relationships": [],
+  "limitations": "Raw related search terms, relative interest and reported change; not diagnoses or demand counts.",
+  "relationship_count": 1,
+  "relationship_counts": {
+    "pearson_numeric": 0,
+    "eta_numeric_by_category": 1,
+    "cramers_v_categorical": 0
+  },
+  "top_associations": [
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "increase percent",
+      "field_2": "search interest",
+      "strength": 0.393197,
+      "sample_n": 50,
+      "interpretation": "category separation of numeric values; descriptive only"
+    }
+  ]
+}

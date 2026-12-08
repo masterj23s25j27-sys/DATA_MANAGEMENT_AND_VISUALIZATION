@@ -1,0 +1,16 @@
+field,inferred_type,rows,missing,missing_pct,unique_values,min,max,mean,top_values
+medicine_id,categorical/text,18,0,0,18,,,,MED-001 (1) | MED-002 (1) | MED-003 (1) | MED-004 (1) | MED-005 (1)
+medicine_name,categorical/text,18,0,0,18,,,,Semaglutide (1) | Metformin Hydrochloride (1) | Insulin Glargine (1) | Empagliflozin (1) | Tirzepatide (1)
+brand_examples,categorical/text,18,0,0,18,,,,"Ozempic, Wegovy, Rybelsus (1) | Glucophage, Bolamyn (1) | Lantus, Abasaglar, Toujeo (1) | Jardiance (1) | Mounjaro (1)"
+disease_target,categorical/text,18,0,0,8,,,,Diabetes (4) | Obesity (2) | Anxiety (2) | Depression (2) | Hypertension (2)
+bnf_atc_code,categorical/text,18,0,0,18,,,,A10BJ06 (1) | A10BA02 (1) | A10AE04 (1) | A10BK03 (1) | A10BX16 (1)
+drug_class,categorical/text,18,0,0,17,,,,SSRI Antidepressant (2) | GLP-1 Receptor Agonist (1) | Biguanide (1) | Long-Acting Basal Insulin (1) | SGLT2 Inhibitor (1)
+annual_prescriptions_uk_millions,numeric,18,0,0,18,0.6,59.6,14.3056,3.8 (1) | 24.6 (1) | 4.2 (1) | 5.1 (1) | 1.9 (1)
+monthly_cost_gbp_per_patient,numeric,18,0,0,18,1.15,92,20.7856,73.25 (1) | 2.40 (1) | 28.50 (1) | 36.59 (1) | 92.00 (1)
+supply_status,categorical/text,18,0,0,4,,,,Stable (7) | Regional Tightness (4) | Tight Supply (4) | Critical Shortage (3)
+shortage_severity_score,numeric,18,0,0,18,11,92,41.1667,92 (1) | 14 (1) | 48 (1) | 38 (1) | 88 (1)
+lead_time_days,date,18,0,0,18,,,,145 (1) | 21 (1) | 54 (1) | 42 (1) | 130 (1)
+api_primary_source_region,categorical/text,18,0,0,11,,,,India / China (4) | India (3) | India / EU (2) | UK / EU (2) | Denmark / EU (1)
+shortage_root_cause,categorical/text,18,0,0,18,,,,Global surge in off-label weight-loss demand & injector pen assembly bottleneck (1) | High-volume generic API concentration in 3 overseas plants (1) | Cold-chain logistics & cartridge glass vial constraints (1) | Rapid guideline expansion to Heart Failure & CKD cohorts (1) | Unprecedented obesity clinic rollout outstripping sterile fill-finish capacity (1)
+alternative_medicine,categorical/text,18,0,0,18,,,,Dulaglutide / Empagliflozin (1) | Gliclazide / Sitagliptin (1) | Insulin Detemir / Degludec (1) | Dapagliflozin (1) | Semaglutide / Orlistat (1)
+clinical_monitoring_required,categorical/text,18,0,0,18,,,,HbA1c + amylase/lipase + retinopathy screening (1) | Annual eGFR (renal function) + serum Vitamin B12 after 3+ years (1) | Daily blood glucose + quarterly HbA1c + hypoglycaemia log (1) | eGFR + blood/urine ketones (DKA risk) + genital mycotic infection check (1) | Thyroid nodule check + gallbladder ultrasound if symptomatic + renal panel (1)

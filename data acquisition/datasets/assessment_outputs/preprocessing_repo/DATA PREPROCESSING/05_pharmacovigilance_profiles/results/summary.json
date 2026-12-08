@@ -1,0 +1,209 @@
+{
+  "dataset": "Long-term safety profiles",
+  "source_file": "project_datasets/long_term_side_effects_pharmacovigilance.csv",
+  "rows": 20,
+  "columns": 16,
+  "duplicates": 0,
+  "malformed_row_widths": 0,
+  "numeric_fields": [
+    "incidence_1yr_pct",
+    "incidence_3yr_pct",
+    "incidence_5_to_10yr_pct",
+    "faers_mhra_reports_count",
+    "hospitalisation_per_10k_patient_yrs",
+    "discontinuation_rate_pct"
+  ],
+  "eligible_low_cardinality_fields": [
+    "disease_target",
+    "onset_horizon",
+    "severity_classification"
+  ],
+  "pearson_pair_count": 15,
+  "top_numeric_relationships": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_1yr_pct",
+      "field_2": "incidence_3yr_pct",
+      "strength": 0.967804,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_3yr_pct",
+      "field_2": "incidence_5_to_10yr_pct",
+      "strength": 0.930203,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_1yr_pct",
+      "field_2": "incidence_5_to_10yr_pct",
+      "strength": 0.831866,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_3yr_pct",
+      "field_2": "discontinuation_rate_pct",
+      "strength": 0.59428,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_1yr_pct",
+      "field_2": "discontinuation_rate_pct",
+      "strength": 0.532252,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_5_to_10yr_pct",
+      "field_2": "discontinuation_rate_pct",
+      "strength": 0.486741,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_1yr_pct",
+      "field_2": "faers_mhra_reports_count",
+      "strength": 0.413985,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_3yr_pct",
+      "field_2": "faers_mhra_reports_count",
+      "strength": 0.379478,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_5_to_10yr_pct",
+      "field_2": "faers_mhra_reports_count",
+      "strength": 0.374277,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "hospitalisation_per_10k_patient_yrs",
+      "field_2": "discontinuation_rate_pct",
+      "strength": -0.364886,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    }
+  ],
+  "limitations": "Curated medicine/adverse-effect profiles with horizon fields and safety measures; not a patient-level incidence cohort.",
+  "relationship_count": 36,
+  "relationship_counts": {
+    "pearson_numeric": 15,
+    "eta_numeric_by_category": 18,
+    "cramers_v_categorical": 3
+  },
+  "top_associations": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_1yr_pct",
+      "field_2": "incidence_3yr_pct",
+      "strength": 0.967804,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_3yr_pct",
+      "field_2": "incidence_5_to_10yr_pct",
+      "strength": 0.930203,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "severity_classification",
+      "field_2": "hospitalisation_per_10k_patient_yrs",
+      "strength": 0.878172,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "onset_horizon",
+      "field_2": "discontinuation_rate_pct",
+      "strength": 0.858199,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "incidence_1yr_pct",
+      "field_2": "incidence_5_to_10yr_pct",
+      "strength": 0.831866,
+      "sample_n": 20,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "severity_classification",
+      "field_2": "incidence_5_to_10yr_pct",
+      "strength": 0.816885,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "onset_horizon",
+      "field_2": "incidence_5_to_10yr_pct",
+      "strength": 0.808727,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "onset_horizon",
+      "field_2": "incidence_3yr_pct",
+      "strength": 0.790784,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "onset_horizon",
+      "field_2": "hospitalisation_per_10k_patient_yrs",
+      "strength": 0.757735,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "onset_horizon",
+      "field_2": "incidence_1yr_pct",
+      "strength": 0.752166,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "disease_target",
+      "field_2": "faers_mhra_reports_count",
+      "strength": 0.709619,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "severity_classification",
+      "field_2": "incidence_3yr_pct",
+      "strength": 0.705312,
+      "sample_n": 20,
+      "interpretation": "category separation of numeric values; descriptive only"
+    }
+  ]
+}

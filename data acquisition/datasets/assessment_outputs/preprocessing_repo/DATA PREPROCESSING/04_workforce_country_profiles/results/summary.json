@@ -1,0 +1,210 @@
+{
+  "dataset": "Workforce and clinical-burden profiles",
+  "source_file": "project_datasets/doctors_workforce_and_clinical_burden.csv",
+  "rows": 70,
+  "columns": 12,
+  "duplicates": 0,
+  "malformed_row_widths": 0,
+  "numeric_fields": [
+    "Physicians_Per_1000_Pop",
+    "Nurses_Per_1000_Pop",
+    "Pharmacists_Per_10000_Pop",
+    "Endocrinologists_Per_100k",
+    "Psychiatrists_Per_100k",
+    "Avg_GP_Wait_Days",
+    "Medicine_Shortage_Vulnerability_Index",
+    "Out_Of_Pocket_Health_Spend_Pct"
+  ],
+  "eligible_low_cardinality_fields": [
+    "Income_Group",
+    "EHR_Pharmacovigilance_Maturity"
+  ],
+  "pearson_pair_count": 28,
+  "top_numeric_relationships": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Endocrinologists_Per_100k",
+      "strength": 0.904064,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Nurses_Per_1000_Pop",
+      "field_2": "Psychiatrists_Per_100k",
+      "strength": 0.840827,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Avg_GP_Wait_Days",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": 0.802113,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Endocrinologists_Per_100k",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": -0.782777,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Endocrinologists_Per_100k",
+      "field_2": "Psychiatrists_Per_100k",
+      "strength": 0.769101,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Psychiatrists_Per_100k",
+      "strength": 0.767385,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Nurses_Per_1000_Pop",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": -0.729418,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Medicine_Shortage_Vulnerability_Index",
+      "field_2": "Out_Of_Pocket_Health_Spend_Pct",
+      "strength": 0.705582,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Nurses_Per_1000_Pop",
+      "field_2": "Endocrinologists_Per_100k",
+      "strength": 0.684497,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Nurses_Per_1000_Pop",
+      "strength": 0.674302,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    }
+  ],
+  "limitations": "Curated country-level workforce, access and vulnerability profiles. Validate provenance and indicator years.",
+  "relationship_count": 45,
+  "relationship_counts": {
+    "pearson_numeric": 28,
+    "eta_numeric_by_category": 16,
+    "cramers_v_categorical": 1
+  },
+  "top_associations": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Endocrinologists_Per_100k",
+      "strength": 0.904064,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "EHR_Pharmacovigilance_Maturity",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": 0.898938,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "Income_Group",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": 0.884354,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Nurses_Per_1000_Pop",
+      "field_2": "Psychiatrists_Per_100k",
+      "strength": 0.840827,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "Income_Group",
+      "field_2": "Endocrinologists_Per_100k",
+      "strength": 0.830018,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Avg_GP_Wait_Days",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": 0.802113,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Endocrinologists_Per_100k",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": -0.782777,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Endocrinologists_Per_100k",
+      "field_2": "Psychiatrists_Per_100k",
+      "strength": 0.769101,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Physicians_Per_1000_Pop",
+      "field_2": "Psychiatrists_Per_100k",
+      "strength": 0.767385,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "Income_Group",
+      "field_2": "Nurses_Per_1000_Pop",
+      "strength": 0.738209,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Nurses_Per_1000_Pop",
+      "field_2": "Medicine_Shortage_Vulnerability_Index",
+      "strength": -0.729418,
+      "sample_n": 70,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "Income_Group",
+      "field_2": "Physicians_Per_1000_Pop",
+      "strength": 0.726379,
+      "sample_n": 70,
+      "interpretation": "category separation of numeric values; descriptive only"
+    }
+  ]
+}

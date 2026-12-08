@@ -1,0 +1,2 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+pearson_numeric,search_interest,increase_percent,-0.003436,50,linear association; descriptive only

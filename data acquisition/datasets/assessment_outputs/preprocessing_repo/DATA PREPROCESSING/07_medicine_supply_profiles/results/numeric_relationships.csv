@@ -1,0 +1,4 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+pearson_numeric,monthly_cost_gbp_per_patient,shortage_severity_score,0.701689,18,linear association; descriptive only
+pearson_numeric,annual_prescriptions_uk_millions,monthly_cost_gbp_per_patient,-0.522813,18,linear association; descriptive only
+pearson_numeric,annual_prescriptions_uk_millions,shortage_severity_score,-0.504142,18,linear association; descriptive only

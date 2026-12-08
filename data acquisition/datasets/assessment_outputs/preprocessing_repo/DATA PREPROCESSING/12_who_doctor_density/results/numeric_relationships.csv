@@ -1,0 +1,4 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+pearson_numeric,value,value_numeric,1,3693,linear association; descriptive only
+pearson_numeric,year,value,-0.011667,3693,linear association; descriptive only
+pearson_numeric,year,value_numeric,-0.011667,3693,linear association; descriptive only

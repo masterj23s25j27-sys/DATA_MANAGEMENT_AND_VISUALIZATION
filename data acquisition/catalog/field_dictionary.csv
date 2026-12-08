@@ -1,0 +1,184 @@
+﻿table,field,observed_type,blank_or_question_cells,distinct_populated_values,observed_interval
+regional_search_mix,Region,Identifier,0,70,
+regional_search_mix,Diabetes,Integer,0,31,8 to 60
+regional_search_mix,Anxiety,Integer,0,23,5 to 84
+regional_search_mix,Depression,Integer,0,16,2 to 17
+regional_search_mix,Hypertension,Integer,0,20,2 to 28
+regional_search_mix,Asthma,Integer,0,13,1 to 15
+regional_search_mix,Chronic Obstructive Pulmonary Disease,Integer,0,11,0 to 10
+regional_search_mix,Obesity,Integer,0,14,1 to 50
+regional_search_mix,Coronary artery disease,Integer,0,7,0 to 8
+classified_queries,query_id,Identifier,0,50,
+classified_queries,query,Text,0,50,
+classified_queries,search_interest,Integer,0,12,1 to 100
+classified_queries,increase_percent,Integer,0,15,-80 to 40
+classified_queries,clinical_intent_category,Text,0,6,
+classified_queries,detected_language,Text,0,7,
+legacy_audit,audit_id,Identifier,0,6,
+legacy_audit,dataset_name,Text,0,6,
+legacy_audit,quality_dimension,Text,0,6,
+legacy_audit,severity_level,Text,0,3,
+legacy_audit,metric_score_pct,Number,0,6,64.0 to 94.0
+legacy_audit,issue_detected_and_evidence,Text,0,6,
+legacy_audit,technical_or_analytical_remediation,Text,0,6,
+legacy_audit,ethical_and_ai_governance_implication,Text,0,6,
+workforce_profiles,Region,Identifier,0,70,
+workforce_profiles,ISO_Code,Identifier,0,70,
+workforce_profiles,Income_Group,Text,0,4,
+workforce_profiles,Physicians_Per_1000_Pop,Number,0,41,0.2 to 6.3
+workforce_profiles,Nurses_Per_1000_Pop,Number,0,57,0.5 to 18.4
+workforce_profiles,Pharmacists_Per_10000_Pop,Number,0,53,0.8 to 19.8
+workforce_profiles,Endocrinologists_Per_100k,Number,0,38,0.0 to 6.8
+workforce_profiles,Psychiatrists_Per_100k,Number,0,60,0.0 to 52.0
+workforce_profiles,Avg_GP_Wait_Days,Number,0,57,2.0 to 17.5
+workforce_profiles,Medicine_Shortage_Vulnerability_Index,Integer,0,58,26 to 94
+workforce_profiles,Out_Of_Pocket_Health_Spend_Pct,Number,0,70,7.8 to 73.0
+workforce_profiles,EHR_Pharmacovigilance_Maturity,Text,0,4,
+adr_profiles,adr_id,Identifier,0,20,
+adr_profiles,medicine_id,Identifier,0,18,
+adr_profiles,medicine_name,Text,0,18,
+adr_profiles,disease_target,Text,0,8,
+adr_profiles,primary_side_effect_long_run,Text,0,20,
+adr_profiles,affected_organ_system,Text,0,18,
+adr_profiles,onset_horizon,Text,0,8,
+adr_profiles,incidence_1yr_pct,Number,0,20,0.05 to 9.5
+adr_profiles,incidence_3yr_pct,Number,0,20,0.18 to 19.2
+adr_profiles,incidence_5_to_10yr_pct,Number,0,20,0.65 to 28.5
+adr_profiles,severity_classification,Text,0,10,
+adr_profiles,faers_mhra_reports_count,Integer,0,20,9420 to 68400
+adr_profiles,hospitalisation_per_10k_patient_yrs,Number,0,20,6.1 to 64.0
+adr_profiles,discontinuation_rate_pct,Number,0,20,4.2 to 38.0
+adr_profiles,biological_mechanism,Text,0,20,
+adr_profiles,mitigation_and_clinical_action,Text,0,20,
+country_master,Region,Identifier,0,70,
+country_master,ISO_Code,Identifier,0,70,
+country_master,Income_Group,Text,0,4,
+country_master,Diabetes,Integer,0,31,8 to 60
+country_master,Anxiety,Integer,0,23,5 to 84
+country_master,Depression,Integer,0,16,2 to 17
+country_master,Hypertension,Integer,0,20,2 to 28
+country_master,Asthma,Integer,0,13,1 to 15
+country_master,COPD,Integer,0,11,0 to 10
+country_master,Obesity,Integer,0,14,1 to 50
+country_master,CAD,Integer,0,7,0 to 8
+country_master,Compositional_Row_Sum,Integer,0,1,100 to 100
+country_master,Metabolic_Cluster_Share,Integer,0,28,11 to 77
+country_master,Mental_Health_Cluster_Share,Integer,0,27,14 to 87
+country_master,Respiratory_Cluster_Share,Integer,0,15,2 to 18
+country_master,Physicians_Per_1000_Pop,Number,0,41,0.2 to 6.3
+country_master,Nurses_Per_1000_Pop,Number,0,57,0.5 to 18.4
+country_master,Pharmacists_Per_10000_Pop,Number,0,53,0.8 to 19.8
+country_master,Endocrinologists_Per_100k,Number,0,38,0 to 6.8
+country_master,Psychiatrists_Per_100k,Number,0,60,0 to 52
+country_master,Avg_GP_Wait_Days,Number,0,57,2 to 17.5
+country_master,Medicine_Shortage_Vulnerability_Index,Integer,0,58,26 to 94
+country_master,Out_Of_Pocket_Health_Spend_Pct,Number,0,70,7.8 to 73
+country_master,EHR_Pharmacovigilance_Maturity,Text,0,4,
+country_master,Composite_Supply_Clinician_Risk_Score,Number,0,66,18.1 to 86.5
+medicine_supply,medicine_id,Identifier,0,18,
+medicine_supply,medicine_name,Text,0,18,
+medicine_supply,brand_examples,Text,0,18,
+medicine_supply,disease_target,Text,0,8,
+medicine_supply,bnf_atc_code,Text,0,18,
+medicine_supply,drug_class,Text,0,17,
+medicine_supply,annual_prescriptions_uk_millions,Number,0,18,0.6 to 59.6
+medicine_supply,monthly_cost_gbp_per_patient,Number,0,18,1.15 to 92.00
+medicine_supply,supply_status,Text,0,4,
+medicine_supply,shortage_severity_score,Integer,0,18,11 to 92
+medicine_supply,lead_time_days,Integer,0,18,16 to 145
+medicine_supply,api_primary_source_region,Text,0,11,
+medicine_supply,shortage_root_cause,Text,0,18,
+medicine_supply,alternative_medicine,Text,0,18,
+medicine_supply,clinical_monitoring_required,Text,0,18,
+related_queries,query,Text,0,50,
+related_queries,search interest,Integer,0,12,1 to 100
+related_queries,increase percent,Percentage text,0,15,
+england_monthly,Time,Date or timestamp,0,61,2021-11-01 to 2026-11-01
+england_monthly,Diabetes,Integer,0,28,54 to 100
+england_monthly,Anxiety,Integer,0,25,61 to 91
+england_monthly,Depression,Integer,0,18,32 to 50
+england_monthly,Hypertension,Integer,0,23,23 to 57
+england_monthly,Asthma,Integer,0,10,16 to 25
+england_monthly,Chronic Obstructive Pulmonary Disease,Integer,0,15,9 to 29
+england_monthly,Obesity,Integer,0,14,7 to 29
+england_monthly,Coronary artery disease,Integer,0,5,3 to 7
+worldwide_daily,Time,Date or timestamp,0,90,2026-08-17 to 2026-11-14
+worldwide_daily,Diabetes,Integer,0,27,35 to 89
+worldwide_daily,Anxiety,Integer,0,31,23 to 100
+worldwide_daily,Depression,Integer,0,20,12 to 59
+worldwide_daily,Hypertension,Integer,0,19,14 to 42
+worldwide_daily,Asthma,Integer,0,11,7 to 21
+worldwide_daily,Chronic Obstructive Pulmonary Disease,Integer,0,7,3 to 13
+worldwide_daily,Obesity,Integer,0,17,8 to 35
+worldwide_daily,Coronary artery disease,Integer,0,7,1 to 8
+hospital_encounters,encounter_id,Identifier,0,101766,
+hospital_encounters,patient_nbr,Identifier,0,71518,
+hospital_encounters,race,Text,2273,5,
+hospital_encounters,gender,Text,0,3,
+hospital_encounters,age,Text,0,10,
+hospital_encounters,weight,Text,98569,9,
+hospital_encounters,admission_type_id,Integer,0,8,1 to 8
+hospital_encounters,discharge_disposition_id,Integer,0,26,1 to 28
+hospital_encounters,admission_source_id,Integer,0,17,1 to 25
+hospital_encounters,time_in_hospital,Integer,0,14,1 to 14
+hospital_encounters,payer_code,Text,40256,17,
+hospital_encounters,medical_specialty,Text,49949,72,
+hospital_encounters,num_lab_procedures,Integer,0,118,1 to 132
+hospital_encounters,num_procedures,Integer,0,7,0 to 6
+hospital_encounters,num_medications,Integer,0,75,1 to 81
+hospital_encounters,number_outpatient,Integer,0,39,0 to 42
+hospital_encounters,number_emergency,Integer,0,33,0 to 76
+hospital_encounters,number_inpatient,Integer,0,21,0 to 21
+hospital_encounters,diag_1,Text,21,716,
+hospital_encounters,diag_2,Text,358,748,
+hospital_encounters,diag_3,Text,1423,789,
+hospital_encounters,number_diagnoses,Integer,0,16,1 to 16
+hospital_encounters,max_glu_serum,Text,0,4,
+hospital_encounters,A1Cresult,Text,0,4,
+hospital_encounters,metformin,Text,0,4,
+hospital_encounters,repaglinide,Text,0,4,
+hospital_encounters,nateglinide,Text,0,4,
+hospital_encounters,chlorpropamide,Text,0,4,
+hospital_encounters,glimepiride,Text,0,4,
+hospital_encounters,acetohexamide,Text,0,2,
+hospital_encounters,glipizide,Text,0,4,
+hospital_encounters,glyburide,Text,0,4,
+hospital_encounters,tolbutamide,Text,0,2,
+hospital_encounters,pioglitazone,Text,0,4,
+hospital_encounters,rosiglitazone,Text,0,4,
+hospital_encounters,acarbose,Text,0,4,
+hospital_encounters,miglitol,Text,0,4,
+hospital_encounters,troglitazone,Text,0,2,
+hospital_encounters,tolazamide,Text,0,3,
+hospital_encounters,examide,Text,0,1,
+hospital_encounters,citoglipton,Text,0,1,
+hospital_encounters,insulin,Text,0,4,
+hospital_encounters,glyburide-metformin,Text,0,4,
+hospital_encounters,glipizide-metformin,Text,0,2,
+hospital_encounters,glimepiride-pioglitazone,Text,0,2,
+hospital_encounters,metformin-rosiglitazone,Text,0,2,
+hospital_encounters,metformin-pioglitazone,Text,0,2,
+hospital_encounters,change,Text,0,2,
+hospital_encounters,diabetesMed,Text,0,2,
+hospital_encounters,readmitted,Text,0,3,
+who_doctor_density,country_code,Identifier,0,205,
+who_doctor_density,country_group,Text,11,6,
+who_doctor_density,year,Integer,0,35,1990 to 2024
+who_doctor_density,indicator_code,Text,0,1,
+who_doctor_density,occupation_dimension,Unavailable,3693,0,
+who_doctor_density,value,Number,0,2465,0.13 to 95.42
+who_doctor_density,value_numeric,Number,0,2465,0.13 to 95.42
+who_doctor_density,source_comment,Text,11,1,
+who_doctor_density,source_record_date,Date or timestamp,0,2,2026-01-23T13:29:16.4+01:00 to 2026-03-11T08:54:21.983+01:00
+wdi_diabetes,iso3,Identifier,0,261,
+wdi_diabetes,country,Text,0,261,
+wdi_diabetes,year,Integer,0,66,1960 to 2025
+wdi_diabetes,indicator_code,Text,0,1,
+wdi_diabetes,indicator,Text,0,1,
+wdi_diabetes,value,Number,16709,237,0 to 31.4
+wdi_diabetes,unit,Unavailable,17226,0,
+wdi_diabetes,obs_status,Unavailable,17226,0,
+wdi_diabetes,region_code,Text,0,8,
+wdi_diabetes,region,Text,0,8,
+wdi_diabetes,income_level,Text,0,5,
+wdi_diabetes,is_aggregate,Text,0,2,

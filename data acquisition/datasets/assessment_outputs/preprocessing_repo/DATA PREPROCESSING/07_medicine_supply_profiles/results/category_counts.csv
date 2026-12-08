@@ -1,0 +1,24 @@
+field,category,count
+disease_target,Diabetes,4
+disease_target,Obesity,2
+disease_target,Anxiety,2
+disease_target,Depression,2
+disease_target,Hypertension,2
+disease_target,Asthma,2
+disease_target,Chronic Obstructive Pulmonary Disease,2
+disease_target,Coronary artery disease,2
+supply_status,Stable,7
+supply_status,Regional Tightness,4
+supply_status,Tight Supply,4
+supply_status,Critical Shortage,3
+api_primary_source_region,India / China,4
+api_primary_source_region,India,3
+api_primary_source_region,India / EU,2
+api_primary_source_region,UK / EU,2
+api_primary_source_region,Denmark / EU,1
+api_primary_source_region,EU / USA,1
+api_primary_source_region,EU,1
+api_primary_source_region,USA / EU,1
+api_primary_source_region,EU / India,1
+api_primary_source_region,Sweden / EU,1
+api_primary_source_region,Germany / EU,1

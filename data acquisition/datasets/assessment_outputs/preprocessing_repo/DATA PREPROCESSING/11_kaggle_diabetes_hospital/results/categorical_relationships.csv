@@ -1,0 +1,696 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+eta_numeric_by_category,race,num_lab_procedures,0.026272,99493,category separation of numeric values; descriptive only
+eta_numeric_by_category,race,num_procedures,0.038876,99493,category separation of numeric values; descriptive only
+eta_numeric_by_category,race,num_medications,0.064624,99493,category separation of numeric values; descriptive only
+eta_numeric_by_category,race,number_outpatient,0.056146,99493,category separation of numeric values; descriptive only
+eta_numeric_by_category,race,number_emergency,0.033449,99493,category separation of numeric values; descriptive only
+eta_numeric_by_category,race,number_inpatient,0.02998,99493,category separation of numeric values; descriptive only
+eta_numeric_by_category,race,diag_1,0.024246,97866,category separation of numeric values; descriptive only
+eta_numeric_by_category,race,diag_2,0.029636,96650,category separation of numeric values; descriptive only
+eta_numeric_by_category,race,number_diagnoses,0.099905,99493,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,num_lab_procedures,0.003959,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,num_procedures,0.060066,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,num_medications,0.022031,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,number_outpatient,0.011565,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,number_emergency,0.021096,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,number_inpatient,0.014853,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,diag_1,0.035779,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,diag_2,0.009192,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,gender,number_diagnoses,0.005207,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,num_lab_procedures,0.029923,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,num_procedures,0.150417,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,num_medications,0.155213,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,number_outpatient,0.035222,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,number_emergency,0.108112,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,number_inpatient,0.081746,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,diag_1,0.08603,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,diag_2,0.070198,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,age,number_diagnoses,0.271855,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,num_lab_procedures,0.098407,3197,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,num_procedures,0.118767,3197,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,num_medications,0.060121,3197,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,number_outpatient,0.035103,3197,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,number_emergency,0.088118,3197,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,number_inpatient,0.098332,3197,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,diag_1,0.093742,3068,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,diag_2,0.062867,2977,category separation of numeric values; descriptive only
+eta_numeric_by_category,weight,number_diagnoses,0.114337,3197,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,num_lab_procedures,0.171591,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,num_procedures,0.078368,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,num_medications,0.042354,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,number_outpatient,0.054215,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,number_emergency,0.036222,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,number_inpatient,0.036423,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,diag_1,0.030885,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,diag_2,0.021763,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,max_glu_serum,number_diagnoses,0.053121,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,num_lab_procedures,0.256379,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,num_procedures,0.013778,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,num_medications,0.025326,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,number_outpatient,0.028093,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,number_emergency,0.014756,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,number_inpatient,0.063996,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,diag_1,0.068679,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,diag_2,0.032762,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,A1Cresult,number_diagnoses,0.065765,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,num_lab_procedures,0.0579,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,num_procedures,0.039789,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,num_medications,0.073227,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,number_outpatient,0.01302,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,number_emergency,0.013843,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,number_inpatient,0.07134,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,diag_1,0.039229,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,diag_2,0.009383,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin,number_diagnoses,0.069417,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,num_lab_procedures,0.020413,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,num_procedures,0.005083,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,num_medications,0.024886,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,number_outpatient,0.004248,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,number_emergency,0.010931,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,number_inpatient,0.013399,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,diag_1,0.007779,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,diag_2,0.012895,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,repaglinide,number_diagnoses,0.039927,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,num_lab_procedures,0.008005,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,num_procedures,0.004538,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,num_medications,0.02361,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,number_outpatient,0.003686,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,number_emergency,0.01143,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,number_inpatient,0.008059,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,diag_1,0.002328,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,diag_2,0.007222,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,nateglinide,number_diagnoses,0.017289,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,num_lab_procedures,0.00722,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,num_procedures,0.008304,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,num_medications,0.003592,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,number_outpatient,0.005288,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,number_emergency,0.005104,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,number_inpatient,0.00867,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,diag_1,0.003263,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,diag_2,0.005006,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,chlorpropamide,number_diagnoses,0.0122,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,num_lab_procedures,0.027196,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,num_procedures,0.010656,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,num_medications,0.049084,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,number_outpatient,0.013601,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,number_emergency,0.006125,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,number_inpatient,0.013188,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,diag_1,0.00414,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,diag_2,0.008099,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride,number_diagnoses,0.012608,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,num_lab_procedures,0.003968,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,num_procedures,0.004889,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,num_medications,0.006934,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,number_outpatient,0.000914,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,number_emergency,0.000667,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,number_inpatient,0.001578,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,diag_1,0.000039,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,diag_2,0.00141,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,acetohexamide,number_diagnoses,0.002557,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,num_lab_procedures,0.037794,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,num_procedures,0.009035,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,num_medications,0.064814,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,number_outpatient,0.010196,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,number_emergency,0.008234,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,number_inpatient,0.025039,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,diag_1,0.015493,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,diag_2,0.004912,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide,number_diagnoses,0.009733,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,num_lab_procedures,0.032272,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,num_procedures,0.007414,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,num_medications,0.043091,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,number_outpatient,0.005523,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,number_emergency,0.029567,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,number_inpatient,0.039136,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,diag_1,0.015115,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,diag_2,0.005034,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide,number_diagnoses,0.026941,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,num_lab_procedures,0.001023,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,num_procedures,0.001078,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,num_medications,0.003901,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,number_outpatient,0.002319,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,number_emergency,0.001792,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,number_inpatient,0.004461,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,diag_1,0.004436,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,diag_2,0.00077,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolbutamide,number_diagnoses,0.001447,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,num_lab_procedures,0.029255,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,num_procedures,0.013591,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,num_medications,0.069568,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,number_outpatient,0.013257,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,number_emergency,0.003779,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,number_inpatient,0.02535,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,diag_1,0.02602,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,diag_2,0.006875,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,pioglitazone,number_diagnoses,0.008192,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,num_lab_procedures,0.020261,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,num_procedures,0.015557,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,num_medications,0.0542,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,number_outpatient,0.005176,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,number_emergency,0.009818,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,number_inpatient,0.02148,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,diag_1,0.012694,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,diag_2,0.002874,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,rosiglitazone,number_diagnoses,0.008383,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,num_lab_procedures,0.006275,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,num_procedures,0.001972,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,num_medications,0.019337,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,number_outpatient,0.013433,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,number_emergency,0.005214,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,number_inpatient,0.014091,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,diag_1,0.002799,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,diag_2,0.0068,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,acarbose,number_diagnoses,0.00919,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,num_lab_procedures,0.004349,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,num_procedures,0.003622,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,num_medications,0.004992,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,number_outpatient,0.009717,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,number_emergency,0.002183,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,number_inpatient,0.01256,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,diag_1,0.009031,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,diag_2,0.006114,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,miglitol,number_diagnoses,0.00639,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,num_lab_procedures,0.003745,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,num_procedures,0.004264,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,num_medications,0.002212,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,number_outpatient,0.001583,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,number_emergency,0.001154,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,number_inpatient,0.002733,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,diag_1,0.000735,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,diag_2,0.003274,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,troglitazone,number_diagnoses,0.003493,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,num_lab_procedures,0.001076,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,num_procedures,0.002492,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,num_medications,0.003681,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,number_outpatient,0.005311,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,number_emergency,0.003089,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,number_inpatient,0.005373,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,diag_1,0.00465,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,diag_2,0.003266,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,tolazamide,number_diagnoses,0.012151,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,num_lab_procedures,0.112269,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,num_procedures,0.016913,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,num_medications,0.248565,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,number_outpatient,0.049114,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,number_emergency,0.073723,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,number_inpatient,0.093878,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,diag_1,0.082201,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,diag_2,0.005938,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,insulin,number_diagnoses,0.099537,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,num_lab_procedures,0.012401,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,num_procedures,0.006858,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,num_medications,0.010948,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,number_outpatient,0.007636,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,number_emergency,0.002488,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,number_inpatient,0.011601,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,diag_1,0.016618,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,diag_2,0.003535,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,glyburide-metformin,number_diagnoses,0.011891,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,num_lab_procedures,0.007524,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,num_procedures,0.005309,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,num_medications,0.0035,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,number_outpatient,0.001508,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,number_emergency,0.002403,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,number_inpatient,0.000869,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,diag_1,0.004988,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,diag_2,0.001171,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,glipizide-metformin,number_diagnoses,0.00337,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,num_lab_procedures,0.000812,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,num_procedures,0.002462,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,num_medications,0.00348,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,number_outpatient,0.000914,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,number_emergency,0.000667,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,number_inpatient,0.003387,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,diag_1,0.003712,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,diag_2,0.005843,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,glimepiride-pioglitazone,number_diagnoses,0.005549,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,num_lab_procedures,0.001218,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,num_procedures,0.004315,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,num_medications,0.007897,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,number_outpatient,0.001292,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,number_emergency,0.000943,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,number_inpatient,0.000476,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,diag_1,0.001851,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,diag_2,0.000495,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-rosiglitazone,number_diagnoses,0.003617,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,num_lab_procedures,0.003202,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,num_procedures,0.000624,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,num_medications,0.001534,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,number_outpatient,0.000914,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,number_emergency,0.000667,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,number_inpatient,0.001578,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,diag_1,0.003386,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,diag_2,0.003354,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,metformin-pioglitazone,number_diagnoses,0.005549,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,num_lab_procedures,0.063958,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,num_procedures,0.004448,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,num_medications,0.246846,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,number_outpatient,0.024794,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,number_emergency,0.038818,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,number_inpatient,0.024042,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,diag_1,0.032038,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,diag_2,0.003151,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,change,number_diagnoses,0.053106,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,num_lab_procedures,0.033107,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,num_procedures,0.006821,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,num_medications,0.18691,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,number_outpatient,0.016456,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,number_emergency,0.025923,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,number_inpatient,0.026001,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,diag_1,0.026445,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,diag_2,0.007123,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,diabetesMed,number_diagnoses,0.021186,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,num_lab_procedures,0.039673,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,num_procedures,0.045065,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,num_medications,0.051773,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,number_outpatient,0.083266,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,number_emergency,0.105551,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,number_inpatient,0.234594,101766,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,diag_1,0.017981,100100,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,diag_2,0.004295,98872,category separation of numeric values; descriptive only
+eta_numeric_by_category,readmitted,number_diagnoses,0.112776,101766,category separation of numeric values; descriptive only
+cramers_v_categorical,race,gender,0.053432,99493,categorical association; descriptive only
+cramers_v_categorical,race,age,0.09661,99493,categorical association; descriptive only
+cramers_v_categorical,race,weight,0.067231,3059,categorical association; descriptive only
+cramers_v_categorical,race,max_glu_serum,0.039377,99493,categorical association; descriptive only
+cramers_v_categorical,race,A1Cresult,0.03168,99493,categorical association; descriptive only
+cramers_v_categorical,race,metformin,0.013832,99493,categorical association; descriptive only
+cramers_v_categorical,race,repaglinide,0.015531,99493,categorical association; descriptive only
+cramers_v_categorical,race,nateglinide,0.011397,99493,categorical association; descriptive only
+cramers_v_categorical,race,chlorpropamide,0.007222,99493,categorical association; descriptive only
+cramers_v_categorical,race,glimepiride,0.013422,99493,categorical association; descriptive only
+cramers_v_categorical,race,acetohexamide,0.000852,99493,categorical association; descriptive only
+cramers_v_categorical,race,glipizide,0.01553,99493,categorical association; descriptive only
+cramers_v_categorical,race,glyburide,0.017897,99493,categorical association; descriptive only
+cramers_v_categorical,race,tolbutamide,0.005947,99493,categorical association; descriptive only
+cramers_v_categorical,race,pioglitazone,0.016853,99493,categorical association; descriptive only
+cramers_v_categorical,race,rosiglitazone,0.008833,99493,categorical association; descriptive only
+cramers_v_categorical,race,acarbose,0.009977,99493,categorical association; descriptive only
+cramers_v_categorical,race,miglitol,0.002526,99493,categorical association; descriptive only
+cramers_v_categorical,race,troglitazone,0.001476,99493,categorical association; descriptive only
+cramers_v_categorical,race,tolazamide,0.001045,99493,categorical association; descriptive only
+cramers_v_categorical,race,insulin,0.036576,99493,categorical association; descriptive only
+cramers_v_categorical,race,glyburide-metformin,0.010698,99493,categorical association; descriptive only
+cramers_v_categorical,race,glipizide-metformin,0.003074,99493,categorical association; descriptive only
+cramers_v_categorical,race,glimepiride-pioglitazone,0.000852,99493,categorical association; descriptive only
+cramers_v_categorical,race,metformin-pioglitazone,0.000852,99493,categorical association; descriptive only
+cramers_v_categorical,race,change,0.021378,99493,categorical association; descriptive only
+cramers_v_categorical,race,diabetesMed,0.01323,99493,categorical association; descriptive only
+cramers_v_categorical,race,readmitted,0.02178,99493,categorical association; descriptive only
+cramers_v_categorical,gender,age,0.078558,101766,categorical association; descriptive only
+cramers_v_categorical,gender,weight,0.219647,3197,categorical association; descriptive only
+cramers_v_categorical,gender,max_glu_serum,0.001944,101766,categorical association; descriptive only
+cramers_v_categorical,gender,A1Cresult,0.017209,101766,categorical association; descriptive only
+cramers_v_categorical,gender,metformin,0.003486,101766,categorical association; descriptive only
+cramers_v_categorical,gender,repaglinide,0.004112,101766,categorical association; descriptive only
+cramers_v_categorical,gender,nateglinide,0.004112,101766,categorical association; descriptive only
+cramers_v_categorical,gender,chlorpropamide,0.003276,101766,categorical association; descriptive only
+cramers_v_categorical,gender,glimepiride,0.004149,101766,categorical association; descriptive only
+cramers_v_categorical,gender,acetohexamide,0.001977,101766,categorical association; descriptive only
+cramers_v_categorical,gender,glipizide,0.019543,101766,categorical association; descriptive only
+cramers_v_categorical,gender,glyburide,0.023311,101766,categorical association; descriptive only
+cramers_v_categorical,gender,tolbutamide,0.000478,101766,categorical association; descriptive only
+cramers_v_categorical,gender,pioglitazone,0.006688,101766,categorical association; descriptive only
+cramers_v_categorical,gender,rosiglitazone,0.012089,101766,categorical association; descriptive only
+cramers_v_categorical,gender,acarbose,0.008711,101766,categorical association; descriptive only
+cramers_v_categorical,gender,miglitol,0.005103,101766,categorical association; descriptive only
+cramers_v_categorical,gender,troglitazone,0.004293,101766,categorical association; descriptive only
+cramers_v_categorical,gender,tolazamide,0.004958,101766,categorical association; descriptive only
+cramers_v_categorical,gender,insulin,0.004481,101766,categorical association; descriptive only
+cramers_v_categorical,gender,glyburide-metformin,0.003095,101766,categorical association; descriptive only
+cramers_v_categorical,gender,glipizide-metformin,0.006956,101766,categorical association; descriptive only
+cramers_v_categorical,gender,glimepiride-pioglitazone,0.001977,101766,categorical association; descriptive only
+cramers_v_categorical,gender,metformin-rosiglitazone,0.003505,101766,categorical association; descriptive only
+cramers_v_categorical,gender,metformin-pioglitazone,0.001977,101766,categorical association; descriptive only
+cramers_v_categorical,gender,change,0.015036,101766,categorical association; descriptive only
+cramers_v_categorical,gender,diabetesMed,0.015982,101766,categorical association; descriptive only
+cramers_v_categorical,gender,readmitted,0.013314,101766,categorical association; descriptive only
+cramers_v_categorical,age,weight,0.154161,3197,categorical association; descriptive only
+cramers_v_categorical,age,max_glu_serum,0.036692,101766,categorical association; descriptive only
+cramers_v_categorical,age,A1Cresult,0.106587,101766,categorical association; descriptive only
+cramers_v_categorical,age,metformin,0.065929,101766,categorical association; descriptive only
+cramers_v_categorical,age,repaglinide,0.029911,101766,categorical association; descriptive only
+cramers_v_categorical,age,nateglinide,0.011745,101766,categorical association; descriptive only
+cramers_v_categorical,age,chlorpropamide,0.009186,101766,categorical association; descriptive only
+cramers_v_categorical,age,glimepiride,0.024583,101766,categorical association; descriptive only
+cramers_v_categorical,age,acetohexamide,0.004607,101766,categorical association; descriptive only
+cramers_v_categorical,age,glipizide,0.0371,101766,categorical association; descriptive only
+cramers_v_categorical,age,glyburide,0.049558,101766,categorical association; descriptive only
+cramers_v_categorical,age,tolbutamide,0.016166,101766,categorical association; descriptive only
+cramers_v_categorical,age,pioglitazone,0.030607,101766,categorical association; descriptive only
+cramers_v_categorical,age,rosiglitazone,0.027069,101766,categorical association; descriptive only
+cramers_v_categorical,age,acarbose,0.00867,101766,categorical association; descriptive only
+cramers_v_categorical,age,miglitol,0.007857,101766,categorical association; descriptive only
+cramers_v_categorical,age,troglitazone,0.005191,101766,categorical association; descriptive only
+cramers_v_categorical,age,tolazamide,0.00569,101766,categorical association; descriptive only
+cramers_v_categorical,age,insulin,0.068849,101766,categorical association; descriptive only
+cramers_v_categorical,age,glyburide-metformin,0.010578,101766,categorical association; descriptive only
+cramers_v_categorical,age,glipizide-metformin,0.00472,101766,categorical association; descriptive only
+cramers_v_categorical,age,glimepiride-pioglitazone,0.005196,101766,categorical association; descriptive only
+cramers_v_categorical,age,metformin-rosiglitazone,0.006516,101766,categorical association; descriptive only
+cramers_v_categorical,age,metformin-pioglitazone,0.005196,101766,categorical association; descriptive only
+cramers_v_categorical,age,change,0.057029,101766,categorical association; descriptive only
+cramers_v_categorical,age,diabetesMed,0.044741,101766,categorical association; descriptive only
+cramers_v_categorical,age,readmitted,0.039226,101766,categorical association; descriptive only
+cramers_v_categorical,weight,A1Cresult,0.059012,3197,categorical association; descriptive only
+cramers_v_categorical,weight,metformin,0.076118,3197,categorical association; descriptive only
+cramers_v_categorical,weight,repaglinide,0.028103,3197,categorical association; descriptive only
+cramers_v_categorical,weight,nateglinide,0.035894,3197,categorical association; descriptive only
+cramers_v_categorical,weight,chlorpropamide,0.045527,3197,categorical association; descriptive only
+cramers_v_categorical,weight,glimepiride,0.054375,3197,categorical association; descriptive only
+cramers_v_categorical,weight,glipizide,0.038888,3197,categorical association; descriptive only
+cramers_v_categorical,weight,glyburide,0.033126,3197,categorical association; descriptive only
+cramers_v_categorical,weight,tolbutamide,0.01593,3197,categorical association; descriptive only
+cramers_v_categorical,weight,pioglitazone,0.083743,3197,categorical association; descriptive only
+cramers_v_categorical,weight,rosiglitazone,0.041993,3197,categorical association; descriptive only
+cramers_v_categorical,weight,acarbose,0.01389,3197,categorical association; descriptive only
+cramers_v_categorical,weight,tolazamide,0.024026,3197,categorical association; descriptive only
+cramers_v_categorical,weight,insulin,0.0716,3197,categorical association; descriptive only
+cramers_v_categorical,weight,change,0.082328,3197,categorical association; descriptive only
+cramers_v_categorical,weight,diabetesMed,0.064987,3197,categorical association; descriptive only
+cramers_v_categorical,weight,readmitted,0.063575,3197,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,A1Cresult,0.04368,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,metformin,0.019417,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,repaglinide,0.01051,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,nateglinide,0.005194,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,chlorpropamide,0.002739,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,glimepiride,0.019609,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,acetohexamide,0.000169,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,glipizide,0.012692,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,glyburide,0.007949,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,tolbutamide,0.013606,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,pioglitazone,0.011985,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,rosiglitazone,0.006053,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,acarbose,0.005789,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,miglitol,0.000604,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,troglitazone,0.000293,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,tolazamide,0.001334,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,insulin,0.047622,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,glyburide-metformin,0.004839,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,glipizide-metformin,0.000611,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,glimepiride-pioglitazone,0.000169,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,metformin-rosiglitazone,0.000239,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,metformin-pioglitazone,0.000169,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,change,0.057603,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,diabetesMed,0.049871,101766,categorical association; descriptive only
+cramers_v_categorical,max_glu_serum,readmitted,0.015972,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,metformin,0.04202,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,repaglinide,0.020393,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,nateglinide,0.00487,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,chlorpropamide,0.002845,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,glimepiride,0.020786,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,acetohexamide,0.000574,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,glipizide,0.023862,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,glyburide,0.017982,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,tolbutamide,0.001365,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,pioglitazone,0.012214,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,rosiglitazone,0.011116,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,acarbose,0.012705,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,miglitol,0.004589,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,troglitazone,0.000995,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,tolazamide,0.011258,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,insulin,0.079887,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,glyburide-metformin,0.003218,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,glipizide-metformin,0.006799,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,glimepiride-pioglitazone,0.000574,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,metformin-rosiglitazone,0.006738,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,metformin-pioglitazone,0.000574,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,change,0.115081,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,diabetesMed,0.095858,101766,categorical association; descriptive only
+cramers_v_categorical,A1Cresult,readmitted,0.018562,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,repaglinide,0.010259,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,nateglinide,0.013717,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,chlorpropamide,0.005763,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,glimepiride,0.02841,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,acetohexamide,0.000687,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,glipizide,0.049436,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,glyburide,0.093608,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,tolbutamide,0.003296,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,pioglitazone,0.034271,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,rosiglitazone,0.061017,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,acarbose,0.013821,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,miglitol,0.009256,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,troglitazone,0.00119,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,tolazamide,0.009311,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,insulin,0.031987,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,glyburide-metformin,0.013281,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,glipizide-metformin,0.003137,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,glimepiride-pioglitazone,0.000687,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,metformin-rosiglitazone,0.00366,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,metformin-pioglitazone,0.041467,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,change,0.315403,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,diabetesMed,0.166813,101766,categorical association; descriptive only
+cramers_v_categorical,metformin,readmitted,0.022696,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,nateglinide,0.002256,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,chlorpropamide,0.000263,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,glimepiride,0.00611,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,acetohexamide,0.000048,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,glipizide,0.010861,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,glyburide,0.014879,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,tolbutamide,0.000231,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,pioglitazone,0.015994,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,rosiglitazone,0.007852,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,acarbose,0.013179,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,miglitol,0.010043,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,troglitazone,0.000083,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,tolazamide,0.000214,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,insulin,0.018718,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,glyburide-metformin,0.005891,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,glipizide-metformin,0.000173,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,glimepiride-pioglitazone,0.000048,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,metformin-rosiglitazone,0.000068,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,metformin-pioglitazone,0.000048,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,change,0.072578,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,diabetesMed,0.033286,101766,categorical association; descriptive only
+cramers_v_categorical,repaglinide,readmitted,0.017021,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,chlorpropamide,0.000123,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,glimepiride,0.010559,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,acetohexamide,0.000022,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,glipizide,0.008611,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,glyburide,0.01152,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,tolbutamide,0.000106,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,pioglitazone,0.020399,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,rosiglitazone,0.010261,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,acarbose,0.0001,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,miglitol,0.007232,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,troglitazone,0.000038,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,tolazamide,0.000099,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,insulin,0.005903,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,glyburide-metformin,0.006848,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,glipizide-metformin,0.000079,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,glimepiride-pioglitazone,0.000022,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,metformin-rosiglitazone,0.000031,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,metformin-pioglitazone,0.000022,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,change,0.05368,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,diabetesMed,0.022109,101766,categorical association; descriptive only
+cramers_v_categorical,nateglinide,readmitted,0.004101,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,glimepiride,0.000886,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,acetohexamide,0.000003,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,glipizide,0.005181,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,glyburide,0.003099,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,tolbutamide,0.000014,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,pioglitazone,0.003594,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,rosiglitazone,0.00519,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,acarbose,0.000058,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,miglitol,0.000011,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,troglitazone,0.000005,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,tolazamide,0.000014,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,insulin,0.011347,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,glyburide-metformin,0.000124,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,glipizide-metformin,0.00001,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,glimepiride-pioglitazone,0.000003,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,metformin-rosiglitazone,0.000004,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,metformin-pioglitazone,0.000003,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,change,0.011587,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,diabetesMed,0.007632,101766,categorical association; descriptive only
+cramers_v_categorical,chlorpropamide,readmitted,0.006201,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,acetohexamide,0.000164,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,glipizide,0.0425,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,glyburide,0.040009,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,tolbutamide,0.000789,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,pioglitazone,0.026361,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,rosiglitazone,0.025644,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,acarbose,0.011062,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,miglitol,0.013647,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,troglitazone,0.007454,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,tolazamide,0.000728,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,insulin,0.011796,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,glyburide-metformin,0.006419,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,glipizide-metformin,0.000593,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,glimepiride-pioglitazone,0.000164,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,metformin-rosiglitazone,0.000232,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,metformin-pioglitazone,0.000164,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,change,0.133735,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,diabetesMed,0.065743,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride,readmitted,0.009046,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,glipizide,0.000418,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,glyburide,0.000347,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,tolbutamide,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,pioglitazone,0.000234,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,rosiglitazone,0.000203,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,acarbose,0.00001,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,miglitol,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,troglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,tolazamide,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,insulin,0.003968,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,glyburide-metformin,0.000022,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,glipizide-metformin,0,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,glimepiride-pioglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,metformin-rosiglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,metformin-pioglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,change,0.002482,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,diabetesMed,0.000822,101766,categorical association; descriptive only
+cramers_v_categorical,acetohexamide,readmitted,0.003451,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,glyburide,0.062204,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,tolbutamide,0.002005,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,pioglitazone,0.029206,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,rosiglitazone,0.027757,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,acarbose,0.02284,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,miglitol,0.014546,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,troglitazone,0.000724,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,tolazamide,0.002648,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,insulin,0.034465,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,glyburide-metformin,0.015652,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,glipizide-metformin,0.001473,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,glimepiride-pioglitazone,0.000418,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,metformin-rosiglitazone,0.000591,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,metformin-pioglitazone,0.000418,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,change,0.191104,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,diabetesMed,0.117743,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide,readmitted,0.016327,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,tolbutamide,0.002565,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,pioglitazone,0.01672,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,rosiglitazone,0.025256,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,acarbose,0.008763,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,miglitol,0.003669,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,troglitazone,0.000601,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,tolazamide,0.001534,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,insulin,0.054394,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,glyburide-metformin,0.006477,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,glipizide-metformin,0.000627,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,glimepiride-pioglitazone,0.000347,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,metformin-rosiglitazone,0.00049,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,metformin-pioglitazone,0.000347,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,change,0.171141,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,diabetesMed,0.104118,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide,readmitted,0.007007,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,pioglitazone,0.001126,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,rosiglitazone,0.000973,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,acarbose,0.000047,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,miglitol,0.000007,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,troglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,tolazamide,0.000007,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,insulin,0.004849,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,glyburide-metformin,0.000106,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,glipizide-metformin,0.000003,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,glimepiride-pioglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,metformin-rosiglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,metformin-pioglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,change,0.000819,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,diabetesMed,0.003942,101766,categorical association; descriptive only
+cramers_v_categorical,tolbutamide,readmitted,0.004008,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,rosiglitazone,0.036749,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,acarbose,0.008798,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,miglitol,0.00243,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,troglitazone,0.000406,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,tolazamide,0.000891,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,insulin,0.010649,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,glyburide-metformin,0.01892,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,glipizide-metformin,0.003806,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,glimepiride-pioglitazone,0.000234,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,metformin-rosiglitazone,0.000331,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,metformin-pioglitazone,0.011152,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,change,0.198835,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,diabetesMed,0.081328,101766,categorical association; descriptive only
+cramers_v_categorical,pioglitazone,readmitted,0.012128,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,acarbose,0.005715,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,miglitol,0.002854,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,troglitazone,0.00625,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,tolazamide,0.002605,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,insulin,0.01369,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,glyburide-metformin,0.005522,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,glipizide-metformin,0.000731,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,glimepiride-pioglitazone,0.000203,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,metformin-rosiglitazone,0.000286,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,metformin-pioglitazone,0.000203,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,change,0.192853,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,diabetesMed,0.074444,101766,categorical association; descriptive only
+cramers_v_categorical,rosiglitazone,readmitted,0.014537,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,miglitol,0.005504,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,troglitazone,0.000017,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,tolazamide,0.000045,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,insulin,0.012045,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,glyburide-metformin,0.006616,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,glipizide-metformin,0.000035,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,glimepiride-pioglitazone,0.00001,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,metformin-rosiglitazone,0.000013,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,metformin-pioglitazone,0.00001,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,change,0.045521,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,diabetesMed,0.014512,101766,categorical association; descriptive only
+cramers_v_categorical,acarbose,readmitted,0.013241,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,troglitazone,0.000002,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,tolazamide,0.000007,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,insulin,0.006225,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,glyburide-metformin,0.00008,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,glipizide-metformin,0.000005,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,glimepiride-pioglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,metformin-rosiglitazone,0.000002,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,metformin-pioglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,change,0.013735,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,diabetesMed,0.005068,101766,categorical association; descriptive only
+cramers_v_categorical,miglitol,readmitted,0.006529,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,tolazamide,0.000002,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,insulin,0.003516,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,glyburide-metformin,0.000038,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,glipizide-metformin,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,glimepiride-pioglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,metformin-rosiglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,metformin-pioglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,change,0.004298,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,diabetesMed,0.001423,101766,categorical association; descriptive only
+cramers_v_categorical,troglitazone,readmitted,0.003289,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,insulin,0.008119,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,glyburide-metformin,0.000099,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,glipizide-metformin,0.000005,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,glimepiride-pioglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,metformin-rosiglitazone,0.000002,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,metformin-pioglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,change,0.002887,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,diabetesMed,0.005135,101766,categorical association; descriptive only
+cramers_v_categorical,tolazamide,readmitted,0.004668,101766,categorical association; descriptive only
+cramers_v_categorical,insulin,glyburide-metformin,0.006947,101766,categorical association; descriptive only
+cramers_v_categorical,insulin,glipizide-metformin,0.002676,101766,categorical association; descriptive only
+cramers_v_categorical,insulin,glimepiride-pioglitazone,0.003968,101766,categorical association; descriptive only
+cramers_v_categorical,insulin,metformin-rosiglitazone,0.005113,101766,categorical association; descriptive only
+cramers_v_categorical,insulin,metformin-pioglitazone,0.003968,101766,categorical association; descriptive only
+cramers_v_categorical,insulin,change,0.534855,101766,categorical association; descriptive only
+cramers_v_categorical,insulin,diabetesMed,0.468908,101766,categorical association; descriptive only
+cramers_v_categorical,insulin,readmitted,0.050385,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide-metformin,glipizide-metformin,0.030805,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide-metformin,glimepiride-pioglitazone,0.000022,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide-metformin,metformin-rosiglitazone,0.000031,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide-metformin,metformin-pioglitazone,0.000022,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide-metformin,change,0.042608,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide-metformin,diabetesMed,0.022157,101766,categorical association; descriptive only
+cramers_v_categorical,glyburide-metformin,readmitted,0.005215,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide-metformin,glimepiride-pioglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide-metformin,metformin-rosiglitazone,0.000001,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide-metformin,metformin-pioglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide-metformin,change,0.008711,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide-metformin,diabetesMed,0.002963,101766,categorical association; descriptive only
+cramers_v_categorical,glipizide-metformin,readmitted,0.004486,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride-pioglitazone,metformin-rosiglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride-pioglitazone,metformin-pioglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride-pioglitazone,change,0.002482,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride-pioglitazone,diabetesMed,0.000822,101766,categorical association; descriptive only
+cramers_v_categorical,glimepiride-pioglitazone,readmitted,0.003451,101766,categorical association; descriptive only
+cramers_v_categorical,metformin-rosiglitazone,metformin-pioglitazone,0,101766,categorical association; descriptive only
+cramers_v_categorical,metformin-rosiglitazone,change,0.003509,101766,categorical association; descriptive only
+cramers_v_categorical,metformin-rosiglitazone,diabetesMed,0.001162,101766,categorical association; descriptive only
+cramers_v_categorical,metformin-rosiglitazone,readmitted,0.002783,101766,categorical association; descriptive only
+cramers_v_categorical,metformin-pioglitazone,change,0.002482,101766,categorical association; descriptive only
+cramers_v_categorical,metformin-pioglitazone,diabetesMed,0.000822,101766,categorical association; descriptive only
+cramers_v_categorical,metformin-pioglitazone,readmitted,0.001968,101766,categorical association; descriptive only
+cramers_v_categorical,change,diabetesMed,0.387526,101766,categorical association; descriptive only
+cramers_v_categorical,change,readmitted,0.046052,101766,categorical association; descriptive only
+cramers_v_categorical,diabetesMed,readmitted,0.061628,101766,categorical association; descriptive only

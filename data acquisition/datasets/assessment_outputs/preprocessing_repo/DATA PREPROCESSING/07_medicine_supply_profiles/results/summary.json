@@ -1,0 +1,150 @@
+{
+  "dataset": "Medicine supply-chain profiles",
+  "source_file": "project_datasets/medicines_and_supply_chain.csv",
+  "rows": 18,
+  "columns": 15,
+  "duplicates": 0,
+  "malformed_row_widths": 1,
+  "numeric_fields": [
+    "annual_prescriptions_uk_millions",
+    "monthly_cost_gbp_per_patient",
+    "shortage_severity_score"
+  ],
+  "eligible_low_cardinality_fields": [
+    "disease_target",
+    "supply_status",
+    "api_primary_source_region"
+  ],
+  "pearson_pair_count": 3,
+  "top_numeric_relationships": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "monthly_cost_gbp_per_patient",
+      "field_2": "shortage_severity_score",
+      "strength": 0.701689,
+      "sample_n": 18,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "annual_prescriptions_uk_millions",
+      "field_2": "monthly_cost_gbp_per_patient",
+      "strength": -0.522813,
+      "sample_n": 18,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "annual_prescriptions_uk_millions",
+      "field_2": "shortage_severity_score",
+      "strength": -0.504142,
+      "sample_n": 18,
+      "interpretation": "linear association; descriptive only"
+    }
+  ],
+  "limitations": "Curated medicine supply profiles with prescription volume, severity, lead time and API-origin fields.",
+  "relationship_count": 15,
+  "relationship_counts": {
+    "pearson_numeric": 3,
+    "eta_numeric_by_category": 9,
+    "cramers_v_categorical": 3
+  },
+  "top_associations": [
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "supply_status",
+      "field_2": "shortage_severity_score",
+      "strength": 0.979562,
+      "sample_n": 18,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "api_primary_source_region",
+      "field_2": "monthly_cost_gbp_per_patient",
+      "strength": 0.954471,
+      "sample_n": 18,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "api_primary_source_region",
+      "field_2": "shortage_severity_score",
+      "strength": 0.910672,
+      "sample_n": 18,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "disease_target",
+      "field_2": "annual_prescriptions_uk_millions",
+      "strength": 0.756987,
+      "sample_n": 18,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "disease_target",
+      "field_2": "monthly_cost_gbp_per_patient",
+      "strength": 0.736326,
+      "sample_n": 18,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "supply_status",
+      "field_2": "api_primary_source_region",
+      "strength": 0.72021,
+      "sample_n": 18,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "monthly_cost_gbp_per_patient",
+      "field_2": "shortage_severity_score",
+      "strength": 0.701689,
+      "sample_n": 18,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "api_primary_source_region",
+      "field_2": "annual_prescriptions_uk_millions",
+      "strength": 0.701653,
+      "sample_n": 18,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "supply_status",
+      "field_2": "monthly_cost_gbp_per_patient",
+      "strength": 0.685629,
+      "sample_n": 18,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "disease_target",
+      "field_2": "shortage_severity_score",
+      "strength": 0.664072,
+      "sample_n": 18,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "cramers_v_categorical",
+      "field_1": "disease_target",
+      "field_2": "api_primary_source_region",
+      "strength": 0.652208,
+      "sample_n": 18,
+      "interpretation": "categorical association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "annual_prescriptions_uk_millions",
+      "field_2": "monthly_cost_gbp_per_patient",
+      "strength": -0.522813,
+      "sample_n": 18,
+      "interpretation": "linear association; descriptive only"
+    }
+  ]
+}

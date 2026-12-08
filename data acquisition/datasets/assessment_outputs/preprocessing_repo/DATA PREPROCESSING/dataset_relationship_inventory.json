@@ -1,0 +1,93 @@
+[
+  {
+    "folder": "01_country_search_mix",
+    "pearson": 28,
+    "eta": 0,
+    "cramers_v": 0,
+    "total": 28
+  },
+  {
+    "folder": "02_cleaned_search_queries",
+    "pearson": 1,
+    "eta": 4,
+    "cramers_v": 1,
+    "total": 6
+  },
+  {
+    "folder": "03_data_quality_audit",
+    "pearson": 0,
+    "eta": 6,
+    "cramers_v": 15,
+    "total": 21
+  },
+  {
+    "folder": "04_workforce_country_profiles",
+    "pearson": 28,
+    "eta": 16,
+    "cramers_v": 1,
+    "total": 45
+  },
+  {
+    "folder": "05_pharmacovigilance_profiles",
+    "pearson": 15,
+    "eta": 18,
+    "cramers_v": 3,
+    "total": 36
+  },
+  {
+    "folder": "06_integrated_country_master",
+    "pearson": 190,
+    "eta": 40,
+    "cramers_v": 1,
+    "total": 231
+  },
+  {
+    "folder": "07_medicine_supply_profiles",
+    "pearson": 3,
+    "eta": 9,
+    "cramers_v": 3,
+    "total": 15
+  },
+  {
+    "folder": "08_raw_related_searches",
+    "pearson": 0,
+    "eta": 1,
+    "cramers_v": 0,
+    "total": 1
+  },
+  {
+    "folder": "09_england_monthly_trends",
+    "pearson": 28,
+    "eta": 0,
+    "cramers_v": 0,
+    "total": 28
+  },
+  {
+    "folder": "10_worldwide_daily_trends",
+    "pearson": 28,
+    "eta": 0,
+    "cramers_v": 0,
+    "total": 28
+  },
+  {
+    "folder": "11_kaggle_diabetes_hospital",
+    "pearson": 36,
+    "eta": 270,
+    "cramers_v": 425,
+    "total": 731
+  },
+  {
+    "folder": "12_who_doctor_density",
+    "pearson": 3,
+    "eta": 6,
+    "cramers_v": 0,
+    "total": 9
+  },
+  {
+    "folder": "13_world_bank_diabetes",
+    "pearson": 1,
+    "eta": 6,
+    "cramers_v": 3,
+    "total": 10
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "dataset": "WHO medical doctors per 10,000",
+  "source_file": "open_sources/who_medical_doctors_per_10000.csv",
+  "rows": 3693,
+  "columns": 9,
+  "duplicates": 0,
+  "malformed_row_widths": 0,
+  "numeric_fields": [
+    "year",
+    "value",
+    "value_numeric"
+  ],
+  "eligible_low_cardinality_fields": [
+    "country_group",
+    "source_record_date"
+  ],
+  "pearson_pair_count": 3,
+  "top_numeric_relationships": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "value",
+      "field_2": "value_numeric",
+      "strength": 1,
+      "sample_n": 3693,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "year",
+      "field_2": "value",
+      "strength": -0.011667,
+      "sample_n": 3693,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "year",
+      "field_2": "value_numeric",
+      "strength": -0.011667,
+      "sample_n": 3693,
+      "interpretation": "linear association; descriptive only"
+    }
+  ],
+  "limitations": "WHO GHO HWF_0001 country-code/year records. Latest reporting years and completeness vary.",
+  "relationship_count": 9,
+  "relationship_counts": {
+    "pearson_numeric": 3,
+    "eta_numeric_by_category": 6,
+    "cramers_v_categorical": 0
+  },
+  "top_associations": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "value",
+      "field_2": "value_numeric",
+      "strength": 1,
+      "sample_n": 3693,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "country_group",
+      "field_2": "value",
+      "strength": 0.72966,
+      "sample_n": 3682,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "country_group",
+      "field_2": "value_numeric",
+      "strength": 0.72966,
+      "sample_n": 3682,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "country_group",
+      "field_2": "year",
+      "strength": 0.260272,
+      "sample_n": 3682,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "source_record_date",
+      "field_2": "year",
+      "strength": 0.085996,
+      "sample_n": 3693,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "year",
+      "field_2": "value",
+      "strength": -0.011667,
+      "sample_n": 3693,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "year",
+      "field_2": "value_numeric",
+      "strength": -0.011667,
+      "sample_n": 3693,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "source_record_date",
+      "field_2": "value",
+      "strength": 0.007496,
+      "sample_n": 3693,
+      "interpretation": "category separation of numeric values; descriptive only"
+    },
+    {
+      "relationship_type": "eta_numeric_by_category",
+      "field_1": "source_record_date",
+      "field_2": "value_numeric",
+      "strength": 0.007496,
+      "sample_n": 3693,
+      "interpretation": "category separation of numeric values; descriptive only"
+    }
+  ]
+}

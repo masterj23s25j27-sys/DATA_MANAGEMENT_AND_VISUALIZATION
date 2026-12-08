@@ -1,0 +1,17 @@
+field,inferred_type,rows,missing,missing_pct,unique_values,min,max,mean,top_values
+adr_id,categorical/text,20,0,0,20,,,,ADR-001 (1) | ADR-002 (1) | ADR-003 (1) | ADR-004 (1) | ADR-005 (1)
+medicine_id,categorical/text,20,0,0,18,,,,MED-001 (2) | MED-002 (2) | MED-003 (1) | MED-004 (1) | MED-005 (1)
+medicine_name,categorical/text,20,0,0,18,,,,Semaglutide (Ozempic/Wegovy) (2) | Metformin Hydrochloride (2) | Insulin Glargine (1) | Empagliflozin (1) | Tirzepatide (Mounjaro) (1)
+disease_target,categorical/text,20,0,0,8,,,,Diabetes (6) | Obesity (2) | Anxiety (2) | Depression (2) | Hypertension (2)
+primary_side_effect_long_run,categorical/text,20,0,0,20,,,,"Gastroparesis, Pancreatitis & Gallbladder Disease (1) | Sarcopenia (Lean Muscle Loss) & Rebound Glycaemic Surge on Cessation (1) | Vitamin B12 Deficiency & Peripheral Neuropathy Acceleration (1) | Metformin-Associated Lactic Acidosis (MALA) in Declining Renal Function (1) | Severe Nocturnal Hypoglycaemia, Lipohypertrophy & Progressive Weight Gain (1)"
+affected_organ_system,categorical/text,20,0,0,18,,,,Musculoskeletal & Metabolic (2) | Renal & Metabolic (2) | Gastrointestinal & Biliary (1) | Neurological & Haematological (1) | Endocrine & Neurological (1)
+onset_horizon,categorical/text,20,0,0,8,,,,1 to 10 Years (6) | 3 to 10 Years (4) | 1 to 5 Years (3) | 2 to 10 Years (3) | 2 to 5 Years (1)
+incidence_1yr_pct,numeric,20,0,0,20,0.05,9.5,4.9975,4.8 (1) | 6.5 (1) | 2.1 (1) | 0.05 (1) | 8.2 (1)
+incidence_3yr_pct,numeric,20,0,0,20,0.18,19.2,10.664,8.9 (1) | 14.2 (1) | 7.4 (1) | 0.18 (1) | 15.6 (1)
+incidence_5_to_10yr_pct,numeric,20,0,0,20,0.65,28.5,17.4925,12.4 (1) | 21.0 (1) | 18.6 (1) | 0.65 (1) | 26.4 (1)
+severity_classification,categorical/text,20,0,0,10,,,,Moderate (5) | Moderate to Severe (4) | Severe (4) | Severe / Black-Box Warning (1) | Critical / Life-Threatening (1)
+faers_mhra_reports_count,numeric,20,0,0,20,9420,68400,33788.5,42850 (1) | 18400 (1) | 29100 (1) | 9420 (1) | 51200 (1)
+hospitalisation_per_10k_patient_yrs,numeric,20,0,0,20,6.1,64,27.065,38.5 (1) | 11.2 (1) | 8.4 (1) | 6.1 (1) | 64.0 (1)
+discontinuation_rate_pct,numeric,20,0,0,20,4.2,38,14.975,16.2 (1) | 24.5 (1) | 7.5 (1) | 4.2 (1) | 5.8 (1)
+biological_mechanism,categorical/text,20,0,0,20,,,,Delayed gastric emptying via vagal GLP-1 receptor activation & rapid weight-loss lithogenicity (1) | Up to 25-40% of weight lost can be lean body mass without resistance training; supply shortages force abrupt stopping (1) | Calcium-dependent ileal membrane antagonism impairs intrinsic factor-B12 complex absorption (1) | Accumulation of biguanide in progressive diabetic nephropathy inhibits hepatic gluconeogenesis from lactate (1) | Exogenous hyperinsulinaemia & recurrent subcutaneous injection into identical adipose sites (1)
+mitigation_and_clinical_action,categorical/text,20,0,0,20,,,,Titrate slowly; screen for biliary colic; pause prior to general anaesthesia (aspiration risk) (1) | Combine with protein + resistance exercise; secure buffer supply to avoid shortage-induced rebound spikes (1) | Mandatory annual serum B12 check after 3 years; distinguish from diabetic peripheral neuropathy (1) | Halve dose if eGFR <45 mL/min; stop immediately if eGFR <30 mL/min or during acute dehydration/sepsis (1) | Deploy Continuous Glucose Monitoring (CGM); rotate injection sites; review basal dose in elderly (1)

@@ -1,0 +1,9 @@
+field,category,count
+Income_Group,High Income,34
+Income_Group,Upper-Middle Income,21
+Income_Group,Lower-Middle Income,14
+Income_Group,Low Income,1
+EHR_Pharmacovigilance_Maturity,High,34
+EHR_Pharmacovigilance_Maturity,Moderate,18
+EHR_Pharmacovigilance_Maturity,Emerging,15
+EHR_Pharmacovigilance_Maturity,Low,3

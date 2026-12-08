@@ -1,0 +1,13 @@
+field,inferred_type,rows,missing,missing_pct,unique_values,min,max,mean,top_values
+iso3,categorical/text,17226,0,0,261,,,,AFE (66) | AFW (66) | ARB (66) | CSS (66) | CEB (66)
+country,categorical/text,17226,0,0,261,,,,Africa Eastern and Southern (66) | Africa Western and Central (66) | Arab World (66) | Caribbean small states (66) | Central Europe and the Baltics (66)
+year,numeric,17226,0,0,66,1960,2025,1992.5,2025 (261) | 2024 (261) | 2023 (261) | 2022 (261) | 2021 (261)
+indicator_code,categorical/text,17226,0,0,1,,,,SH.STA.DIAB.ZS (17226)
+indicator,categorical/text,17226,0,0,1,,,,Diabetes prevalence (% of population ages 20 to 79) (17226)
+value,numeric,17226,16709,97,237,0,31.4,9.1777,7.7 (12) | 12.1 (12) | 7.5 (12) | 8.6 (9) | 4.8 (8)
+unit,categorical/text,17226,17226,100,0,,,,
+obs_status,categorical/text,17226,17226,100,0,,,,
+region_code,categorical/text,17226,0,0,8,,,,ECS (3828) | SSF (3168) | NA (2904) | LCN (2772) | EAS (2442)
+region,categorical/text,17226,0,0,8,,,,Europe & Central Asia (3828) | Sub-Saharan Africa (3168) | Aggregates (2904) | Latin America & Caribbean (2772) | East Asia & Pacific (2442)
+income_level,categorical/text,17226,0,0,5,,,,High income (5676) | Upper middle income (3894) | Lower middle income (3102) | Aggregates (2904) | Low income (1650)
+is_aggregate,categorical/text,17226,0,0,2,,,,false (14322) | true (2904)

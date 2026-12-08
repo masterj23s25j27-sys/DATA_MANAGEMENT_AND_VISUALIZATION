@@ -1,0 +1,97 @@
+﻿resource,domain,status,evidence_id
+heart-attack-eda-ml.ipynb,heart sample,supplied,P8
+heart_statlog_cleveland_hungary_final.csv,heart sample,supplied,P8
+Kaggle COVID literature corpus referenced in notes,literature,source data absent,P8
+New Text Document.txt,literature,supplied,P8
+covid-19-bert-mesh-enabled-knowledge-graph.ipynb,literature,supplied,P8
+CPIC,pharmacogenomics,source data absent,P8
+PharmGKB,pharmacogenomics,source data absent,P8
+NHSBSA English Prescribing Dataset,prescribing,source data absent,P8
+OpenPrescribing,prescribing,source data absent,P8
+IHME Global Burden of Disease,prevalence,source data absent,P8
+NCD-RisC,prevalence,source data absent,P8
+Black Yellow Modern Minimalist Elegant Presentation.pdf,project documentation,supplied,P8
+DM_PRESENTAION_SPEECH.pdf,project documentation,supplied,P8
+DailyMed,safety,source data absent,P8
+EudraVigilance,safety,source data absent,P8
+MHRA Yellow Card,safety,source data absent,P8
+OnSIDES,safety,source data absent,P8
+OpenFDA FAERS,safety,source data absent,P8
+Google Trends,search,reported in speech; extract absent,P8
+EMA medicine shortages,supply,source data absent,P8
+NHS Specialist Pharmacy Service,supply,source data absent,P8
+OpenFDA Drug Shortages,supply,source data absent,P8
+WHO Global Health Observatory,workforce,source data absent,P8
+Google Trends,Already in the project,Catalog reference,P6
+NHSBSA English Prescribing Dataset (EPD),"Prescribing, cost, and shortages",Catalog reference,P6
+"OpenPrescribing (University of Oxford, Bennett Institute)","Prescribing, cost, and shortages",Catalog reference,P6
+NHS dm+d and BNF / SNOMED mapping,"Prescribing, cost, and shortages",Catalog reference,P6
+"NHS Scotland, Wales, and Northern Ireland prescribing open data","Prescribing, cost, and shortages",Catalog reference,P6
+US FDA drug shortages and OpenFDA shortages API,"Prescribing, cost, and shortages",Catalog reference,P6
+FDA Orange Book and Purple Book,"Prescribing, cost, and shortages",Catalog reference,P6
+DailyMed (FDA Structured Product Labels),"Prescribing, cost, and shortages",Catalog reference,P6
+European Medicines Agency shortages catalogue,"Prescribing, cost, and shortages",Catalog reference,P6
+"NHS Specialist Pharmacy Service, medicines supply tool","Prescribing, cost, and shortages",Catalog reference,P6
+ASHP drug shortage list (United States),"Prescribing, cost, and shortages",Catalog reference,P6
+UN Comtrade and pharmaceutical trade,"Prescribing, cost, and shortages",Catalog reference,P6
+OpenFDA drug adverse events (FAERS),Pharmacovigilance and side effects,Catalog reference,P6
+UK MHRA Yellow Card interactive Drug Analysis Profiles,Pharmacovigilance and side effects,Catalog reference,P6
+EudraVigilance public access,Pharmacovigilance and side effects,Catalog reference,P6
+WHO VigiBase,Pharmacovigilance and side effects,Catalog reference,P6
+SIDER 4.1,Pharmacovigilance and side effects,Catalog reference,P6
+OnSIDES (label-extracted adverse reactions),Pharmacovigilance and side effects,Catalog reference,P6
+OFFSIDES and TWOSIDES,Pharmacovigilance and side effects,Catalog reference,P6
+AEOLUS (standardised FAERS),Pharmacovigilance and side effects,Catalog reference,P6
+ADReCS,Pharmacovigilance and side effects,Catalog reference,P6
+IHME Global Burden of Disease,"Disease burden, prevalence, and workforce",Catalog reference,P6
+NCD Risk Factor Collaboration (NCD-RisC),"Disease burden, prevalence, and workforce",Catalog reference,P6
+WHO Global Health Observatory,"Disease burden, prevalence, and workforce",Catalog reference,P6
+OECD Health Statistics,"Disease burden, prevalence, and workforce",Catalog reference,P6
+"NHS Digital workforce, appointments, and QOF","Disease burden, prevalence, and workforce",Catalog reference,P6
+OHID Fingertips,"Disease burden, prevalence, and workforce",Catalog reference,P6
+World Bank World Development Indicators and WHO Global Health Expenditure,"Disease burden, prevalence, and workforce",Catalog reference,P6
+"Our World in Data, health","Disease burden, prevalence, and workforce",Catalog reference,P6
+IDF Diabetes Atlas,"Disease burden, prevalence, and workforce",Catalog reference,P6
+Eurostat health,"Disease burden, prevalence, and workforce",Catalog reference,P6
+WHO ATC / DDD,"Drug knowledge, terminologies, and interactions",Catalog reference,P6
+RxNorm,"Drug knowledge, terminologies, and interactions",Catalog reference,P6
+ChEMBL,"Drug knowledge, terminologies, and interactions",Catalog reference,P6
+PubChem,"Drug knowledge, terminologies, and interactions",Catalog reference,P6
+DrugBank,"Drug knowledge, terminologies, and interactions",Catalog reference,P6
+DrugCentral,"Drug knowledge, terminologies, and interactions",Catalog reference,P6
+Open Targets,"Drug knowledge, terminologies, and interactions",Catalog reference,P6
+MedDRA,"Drug knowledge, terminologies, and interactions",Catalog reference,P6
+CPIC guidelines and gene-drug tables,Pharmacogenomics,Catalog reference,P6
+PharmGKB,Pharmacogenomics,Catalog reference,P6
+ClinVar and gnomAD,Pharmacogenomics,Catalog reference,P6
+GDELT,Context series that explain shocks and respiratory demand,Catalog reference,P6
+Wikimedia pageviews,Context series that explain shocks and respiratory demand,Catalog reference,P6
+OpenAQ,Context series that explain shocks and respiratory demand,Catalog reference,P6
+Copernicus Atmosphere Monitoring Service,Context series that explain shocks and respiratory demand,Catalog reference,P6
+ACLED conflict data,Context series that explain shocks and respiratory demand,Catalog reference,P6
+WorldPop,Context series that explain shocks and respiratory demand,Catalog reference,P6
+ClinicalTrials.gov and the AACT relational extract,"Clinical evidence and trials (context, not tables to join blindly)",Catalog reference,P6
+NICE guidance,"Clinical evidence and trials (context, not tables to join blindly)",Catalog reference,P6
+Europe PMC,"Clinical evidence and trials (context, not tables to join blindly)",Catalog reference,P6
+OpenSAFELY,"Controlled access: free to apply for, not open",Controlled access candidate,P6
+CPRD,"Controlled access: free to apply for, not open",Controlled access candidate,P6
+NHS SDE / TRE,"Controlled access: free to apply for, not open",Controlled access candidate,P6
+UK Biobank,"Controlled access: free to apply for, not open",Controlled access candidate,P6
+MIMIC-IV,"Controlled access: free to apply for, not open",Controlled access candidate,P6
+Synthea,"Controlled access: free to apply for, not open",Synthetic test resource,P6
+Google Trends,Search interest,Observed extract,A1
+NHSBSA English Prescribing Dataset,Prescribing,Source mentioned in speech,A1
+OpenPrescribing,Prescribing,Source mentioned in speech,A1
+OpenFDA Drug Shortages API,Shortages,Source mentioned in speech,A1
+European Medicines Agency medicine shortage information,Shortages,Source mentioned in speech,A1
+NHS Specialist Pharmacy Service,Shortages,Source mentioned in speech,A1
+WHO Global Health Observatory,Workforce,Source mentioned in speech,A1
+OpenFDA FAERS,Safety,Source mentioned in speech,A1
+MHRA Yellow Card,Safety,Source mentioned in speech,A1
+EudraVigilance,Safety,Source mentioned in speech,A1
+DailyMed,Safety,Source mentioned in speech,A1
+OnSIDES,Safety,Source mentioned in speech,A1
+IHME Global Burden of Disease or NCD-RisC,Disease burden,Source mentioned in speech,A1
+"WHO GHO HWF_0001 medical doctors per 10,000",Workforce,Supplied snapshot,P10
+World Bank WDI SH.STA.DIAB.ZS diabetes prevalence,Disease burden,Supplied snapshot,P10
+UCI / Kaggle Diabetes 130-US Hospitals,Historical encounters,Supplied snapshot,P10

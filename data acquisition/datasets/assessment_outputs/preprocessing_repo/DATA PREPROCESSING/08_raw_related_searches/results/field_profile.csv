@@ -1,0 +1,4 @@
+field,inferred_type,rows,missing,missing_pct,unique_values,min,max,mean,top_values
+query,categorical/text,50,0,0,50,,,,diabetes (1) | diabetic (1) | 糖尿病 (1) | diabetes 2 (1) | diabete (1)
+search interest,numeric,50,0,0,12,1,100,5.12,1 (27) | 4 (6) | 2 (6) | 7 (2) | 3 (2)
+increase percent,categorical/text,50,0,0,15,,,,-20% (7) | -30% (6) | -40% (6) | -10% (5) | 10% (5)

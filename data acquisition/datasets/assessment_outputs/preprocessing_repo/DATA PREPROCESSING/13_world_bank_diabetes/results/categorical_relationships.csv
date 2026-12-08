@@ -1,0 +1,10 @@
+relationship_type,field_1,field_2,strength,sample_n,interpretation
+eta_numeric_by_category,region,year,0,17226,category separation of numeric values; descriptive only
+eta_numeric_by_category,region,value,0.557931,517,category separation of numeric values; descriptive only
+eta_numeric_by_category,income_level,year,0,17226,category separation of numeric values; descriptive only
+eta_numeric_by_category,income_level,value,0.27994,517,category separation of numeric values; descriptive only
+eta_numeric_by_category,is_aggregate,year,0,17226,category separation of numeric values; descriptive only
+eta_numeric_by_category,is_aggregate,value,0.00455,517,category separation of numeric values; descriptive only
+cramers_v_categorical,region,income_level,0.56104,17226,categorical association; descriptive only
+cramers_v_categorical,region,is_aggregate,0.848337,17226,categorical association; descriptive only
+cramers_v_categorical,income_level,is_aggregate,0.848337,17226,categorical association; descriptive only

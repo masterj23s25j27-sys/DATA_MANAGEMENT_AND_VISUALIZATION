@@ -1,0 +1,207 @@
+{
+  "dataset": "Worldwide daily search trends",
+  "source_file": "project_datasets/time_series_Worldwide_20260814-1725_20261114-1725.csv",
+  "rows": 90,
+  "columns": 9,
+  "duplicates": 0,
+  "malformed_row_widths": 0,
+  "numeric_fields": [
+    "Diabetes",
+    "Anxiety",
+    "Depression",
+    "Hypertension",
+    "Asthma",
+    "Chronic Obstructive Pulmonary Disease",
+    "Obesity",
+    "Coronary artery disease"
+  ],
+  "eligible_low_cardinality_fields": [],
+  "pearson_pair_count": 28,
+  "top_numeric_relationships": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Depression",
+      "strength": 0.987259,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Depression",
+      "strength": 0.960503,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Coronary artery disease",
+      "strength": 0.95738,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Anxiety",
+      "strength": 0.952735,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Chronic Obstructive Pulmonary Disease",
+      "strength": 0.950158,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Hypertension",
+      "strength": 0.949895,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Asthma",
+      "strength": 0.944398,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Chronic Obstructive Pulmonary Disease",
+      "strength": 0.942641,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Asthma",
+      "strength": 0.942468,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Asthma",
+      "field_2": "Chronic Obstructive Pulmonary Disease",
+      "strength": 0.942174,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    }
+  ],
+  "limitations": "Daily relative Google Trends indices worldwide; synchronized spikes require context review.",
+  "relationship_count": 28,
+  "relationship_counts": {
+    "pearson_numeric": 28,
+    "eta_numeric_by_category": 0,
+    "cramers_v_categorical": 0
+  },
+  "top_associations": [
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Depression",
+      "strength": 0.987259,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Depression",
+      "strength": 0.960503,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Coronary artery disease",
+      "strength": 0.95738,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Anxiety",
+      "strength": 0.952735,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Chronic Obstructive Pulmonary Disease",
+      "strength": 0.950158,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Hypertension",
+      "strength": 0.949895,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Anxiety",
+      "field_2": "Asthma",
+      "strength": 0.944398,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Chronic Obstructive Pulmonary Disease",
+      "strength": 0.942641,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Diabetes",
+      "field_2": "Asthma",
+      "strength": 0.942468,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Asthma",
+      "field_2": "Chronic Obstructive Pulmonary Disease",
+      "strength": 0.942174,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Depression",
+      "field_2": "Chronic Obstructive Pulmonary Disease",
+      "strength": 0.939126,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    },
+    {
+      "relationship_type": "pearson_numeric",
+      "field_1": "Hypertension",
+      "field_2": "Asthma",
+      "strength": 0.936897,
+      "sample_n": 90,
+      "interpretation": "linear association; descriptive only"
+    }
+  ]
+}
