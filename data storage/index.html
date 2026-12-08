@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PharmaGuard data storage</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#eff4f6;color:#182f40;font:16px/1.55 "Segoe UI",system-ui,sans-serif}main{max-width:1250px;margin:auto;padding:0 clamp(1rem,4vw,3.4rem) 3rem}nav{display:flex;flex-wrap:wrap;gap:1rem;padding:1.2rem 0;border-bottom:1px solid #cedbe2}a{color:#0a5e73;text-underline-offset:.18em}header{padding:2.4rem 0 1.1rem}header h1{font-size:clamp(2.4rem,7vw,4.8rem);letter-spacing:-.05em;line-height:1.02;margin:.2rem 0 .7rem}header p{max-width:68ch;margin:.45rem 0}.eyebrow{letter-spacing:.13em;font-size:.8rem;font-weight:750}section{background:white;border:1px solid #d4dfe5;border-radius:.75rem;padding:1.2rem;margin:0 0 1rem}article{padding:.85rem;background:#e9f4f6;border:1px solid #c3dce2;border-radius:.55rem}h2{margin:0 0 .65rem}h3{margin:0 0 .25rem;font-size:1.07rem}article p{margin:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.75rem;margin:.75rem 0}.arrow{text-align:center;font-size:1.6rem;line-height:1.15;color:#0a5e73}.metrics strong{display:block;font-size:1.75rem}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{text-align:left;vertical-align:top;padding:.55rem;border-bottom:1px solid #d9e4e9}th{background:#e9f4f6}li{margin:.4rem 0}code{overflow-wrap:anywhere}@media print{nav{display:none}section{break-inside:avoid}}
+  </style>
+</head>
+<body><main>
+  <nav><a href="#architecture">Storage architecture</a><a href="#process">Storage process</a><a href="#schema">Database relationships</a><a href="#recovery">Backup and restore</a></nav>
+  <header><p class="eyebrow">PHARMAGUARD</p><h1>Data storage and processing</h1><p>Trace the project from original extracts to typed SQLite records, quality checks, and analysis outputs.</p>
+    <div class="grid metrics"><article><strong>123,190</strong> source-backed records</article><article><strong>13</strong> typed source tables</article><article><strong>183</strong> mapped source fields</article></div>
+    <p><a href="README.md">Detailed README</a> · <a href="database/pharmaguard.sqlite.gz">Download SQLite snapshot</a> · <a href="storage_validation.md">Validation report</a></p>
+  </header>
+  <section id="architecture"><h2>Where data is saved</h2>
+    <div class="grid">
+      <article><h3>Source snapshots</h3><p><a href="../data%20acquisition/README.md">Acquisition package</a> stores raw CSV, JSON and ZIP extracts with provider and checksum metadata.</p></article>
+      <article><h3>Validated extracts and envelope</h3><p>The acquisition package holds repaired copies, lineage and the Git LFS combined CSV.</p></article>
+      <article><h3>Typed analytical database</h3><p>Restore the supplied gzip archive into a local SQLite file and query the original source grains.</p></article>
+      <article><h3>Consumption and backup</h3><p>Share aggregate tables, HTML and charts. Store the verified snapshot, hashes and schema as a versioned backup.</p></article>
+    </div>
+  </section>
+  <section id="process"><h2>Storage process</h2>
+    <div class="grid"><article><h3>Register and archive</h3><p>Capture source path, provider, retrieval context, observation coverage, units, grain and SHA-256. Preserve original extracts.</p></article><article><h3>Verify and type</h3><p>Check each envelope record against its validated source. Assign INTEGER, REAL or TEXT and preserve original names in the field catalog.</p></article></div>
+    <div class="arrow" aria-label="Load into a staging database">↓</div>
+    <div class="grid"><article><h3>Load into temporary SQLite</h3><p>Keep separate source tables and a source ordinal. Enforce IDs, index common access paths and link medicine profiles to reaction profiles.</p></article><article><h3>Validate the staged database</h3><p>Reconcile counts, keys, integrity, joins and regional composition. Then publish the validated database file.</p></article></div>
+    <div class="arrow" aria-label="Publish and back up">↓</div>
+    <div class="grid"><article><h3>Query and review</h3><p>Use read-only queries for country benchmarks, medicine review, provenance tracing and aggregate outcomes.</p></article><article><h3>Version and back up</h3><p>Keep the compressed database, schema, snapshot checksums and acquisition release together. Test restore before switching consumers.</p></article></div>
+  </section>
+  <section id="schema"><h2>Database relationships</h2>
+    <div class="scroll"><table><thead><tr><th>Relationship</th><th>Key and responsibility</th></tr></thead><tbody>
+      <tr><td><code>dataset_snapshot → source_catalog → field_catalog</code></td><td>One snapshot has many source tables. A table has one or more field mappings.</td></tr>
+      <tr><td><code>record_locator → source_catalog</code></td><td>Table label and source ordinal reconstruct the envelope ID and paths. The locator is a view across 13 source tables.</td></tr>
+      <tr><td><code>medicine_supply → adr_profiles</code></td><td>One medicine can link to many reactions using the enforced medicine identifier foreign key.</td></tr>
+      <tr><td><code>country_master → who_doctor_density / wdi_diabetes</code></td><td>The benchmark view uses ISO codes, selects the latest populated observation per provider, and retains separate years and units.</td></tr>
+      <tr><td><code>hospital_encounters</code></td><td>One row per US inpatient encounter. The historical sample stays at encounter grain.</td></tr>
+    </tbody></table></div>
+    <p><a href="schema.sql">Full SQL schema</a> · <a href="catalog/storage_fields.csv">Stored columns and types</a> · <a href="queries.sql">Example queries</a></p>
+  </section>
+  <section id="recovery"><h2>Backup and restore</h2>
+    <ol><li>Keep the archive, paired checksums and source version together in controlled storage.</li><li>Run <code>python storage.py restore</code> in a fresh folder or use <code>--database</code> to choose a new file.</li><li>Run <code>python storage.py check</code> and compare row counts and views before sharing a refreshed database.</li></ol>
+    <p>For a new release, build to a distinct path, validate it and keep the last verified snapshot available for rollback. The <a href="README.md">README</a> includes the full command sequence.</p>
+  </section>
+</main></body>
+</html>

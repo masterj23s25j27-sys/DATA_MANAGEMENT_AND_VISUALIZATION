@@ -1,0 +1,18 @@
+﻿check_name,expected,observed,passed
+adr_profiles: row count,20,20,1
+classified_queries: row count,50,50,1
+country benchmark view preserves country grain,70,70,1
+country_master: row count,70,70,1
+england_monthly: row count,61,61,1
+hospital_encounters: row count,101766,101766,1
+legacy_audit: row count,6,6,1
+medicine safety join,20,20,1
+medicine_supply: row count,18,18,1
+regional composition sums to 100,70,70,1
+regional_search_mix: row count,70,70,1
+related_queries: row count,50,50,1
+source payload equality,all records,all records,1
+wdi_diabetes: row count,17226,17226,1
+who_doctor_density: row count,3693,3693,1
+workforce_profiles: row count,70,70,1
+worldwide_daily: row count,90,90,1

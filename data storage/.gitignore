@@ -1,0 +1,5 @@
+/database/*.sqlite
+/database/*.sqlite-shm
+/database/*.sqlite-wal
+/database/*-next.*
+__pycache__/
